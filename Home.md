@@ -313,3 +313,16 @@ Welcome to the imperial_lab wiki!
 * [Баранов](https://github.com/lifeisdream/imperial_lab/wiki/Баранов)
 </details></details>
 
+<details>
+<summary>Эксперты по вероисповеданию</summary>
+
+православный | католик
+---|---|
+|[Бржезинский](https://github.com/lifeisdream/imperial_lab/wiki/Бржезинский)|[Августовский](https://github.com/lifeisdream/imperial_lab/wiki/Августовский)
+|[Варпаховский](https://github.com/lifeisdream/imperial_lab/wiki/Варпаховский)|[Вериго](https://github.com/lifeisdream/imperial_lab/wiki/Вериго)
+|[Васильчиков](https://github.com/lifeisdream/imperial_lab/wiki/Васильчиков)|[Дорожинский](https://github.com/lifeisdream/imperial_lab/wiki/Дорожинский)
+|[Дорожинский](https://github.com/lifeisdream/imperial_lab/wiki/Дорожинский)|[Жебровский](https://github.com/lifeisdream/imperial_lab/wiki/Жебровский)
+|[Здзеховский](https://github.com/lifeisdream/imperial_lab/wiki/Здзеховский)|[Зембицкий](https://github.com/lifeisdream/imperial_lab/wiki/Зембицкий)
+|[Сувчинский](https://github.com/lifeisdream/imperial_lab/wiki/Сувчинский)|
+</details>
+

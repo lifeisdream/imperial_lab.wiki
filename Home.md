@@ -684,3 +684,77 @@ Welcome to the imperial_lab wiki!
 * [Попов](https://github.com/lifeisdream/imperial_lab/wiki/Попов)
 </details></details>
 
+<details>
+<summary>Эксперты по пространству карьеры</summary>
+
+ *** 
+
+
+<details>
+<summary>Западная Сибирь</summary>
+
+* [Здзеховский](https://github.com/lifeisdream/imperial_lab/wiki/Здзеховский) (Курганско-Ялуторовская ПУП, Тюкалинская ПУП) 
+* [Дорожинский](https://github.com/lifeisdream/imperial_lab/wiki/Дорожинский) (Тобольский ПУ отряд) 
+* [Сборовский](https://github.com/lifeisdream/imperial_lab/wiki/Сборовский)
+* [Гурвич](https://github.com/lifeisdream/imperial_lab/wiki/Гурвич) (ссылка в Тоб. губ. 1881 - 1885) 
+* [Биллевич](https://github.com/lifeisdream/imperial_lab/wiki/Биллевич) (Омск, нач. врачебно-питательного пункта; агроном; Нарымский край) 
+* [Верниковский](https://github.com/lifeisdream/imperial_lab/wiki/Верниковский) (Топограф Тобольской, Томской партии по подготовке участков; начальник съемочного отделения Каинской ПУП) 
+* [Нагнибеда](https://github.com/lifeisdream/imperial_lab/wiki/Нагнибеда) (Томский переселенчнский район) 
+* [Гинс](https://github.com/lifeisdream/imperial_lab/wiki/Гинс) (Омск) 
+* [Гружевский](https://github.com/lifeisdream/imperial_lab/wiki/Гружевский) (Зима) 
+</details><details>
+<summary>Восточная Сибирь - Иркутское генерал-губернаторство</summary>
+
+* [Крафт](https://github.com/lifeisdream/imperial_lab/wiki/Крафт) (Иркутск, Чита, Забайкальская область,) 
+* [Астырев](https://github.com/lifeisdream/imperial_lab/wiki/Астырев)
+* [Гружевский](https://github.com/lifeisdream/imperial_lab/wiki/Гружевский) (Иркутск) 
+* [Бронштейн](https://github.com/lifeisdream/imperial_lab/wiki/Бронштейн) (Иркутская КПП, землемер Бурнаркомзем) 
+* [Кокоулин](https://github.com/lifeisdream/imperial_lab/wiki/Кокоулин) (Иркутская партия) 
+</details><details>
+<summary>Дальний Восток - Приамурское генерал-губернаторство</summary>
+
+* [Арцишевский](https://github.com/lifeisdream/imperial_lab/wiki/Арцишевский) (Приморский район, Уссурийская партия) 
+* [Рубинский](https://github.com/lifeisdream/imperial_lab/wiki/Рубинский) (Никольско-Уссурийский подрайон) 
+* [Головачев](https://github.com/lifeisdream/imperial_lab/wiki/Головачев) (производитель землеустроительных работ в Енис. Губ., зав. Перес. р-ном в Заб. Обл.) 
+* [Буссе](https://github.com/lifeisdream/imperial_lab/wiki/Буссе) (Южно-Уссурийский край, Приморская область) 
+* [Варпаховский](https://github.com/lifeisdream/imperial_lab/wiki/Варпаховский) (Южно-Уссурийское переселенческое управление, и.д. землемера, 1896; землемер, 1899; ст. землемер, 1902;  крестьянский начальник в Посьетском участке, 1905.) 
+</details><details>
+<summary>Степной край</summary>
+
+* [Крафт](https://github.com/lifeisdream/imperial_lab/wiki/Крафт) (Тургайская область) 
+* [Остафьев](https://github.com/lifeisdream/imperial_lab/wiki/Остафьев) (Омск) 
+* [Коншин](https://github.com/lifeisdream/imperial_lab/wiki/Коншин) (Выслан на 3 года и 6 месяцев в город Зайсан Семипалатинской области) 
+* [Дорожинский](https://github.com/lifeisdream/imperial_lab/wiki/Дорожинский) (Петропавловский уезд Акмолинского района) 
+* [Сборовский](https://github.com/lifeisdream/imperial_lab/wiki/Сборовский)
+* [Добецкий](https://github.com/lifeisdream/imperial_lab/wiki/Добецкий) (Омская ПП) 
+* [Кордо](https://github.com/lifeisdream/imperial_lab/wiki/Кордо) (Омская ПП) 
+</details><details>
+<summary>Туркестанское генерал-губернаторство</summary>
+
+* [Жебровский](https://github.com/lifeisdream/imperial_lab/wiki/Жебровский) (Джаркентского уезда округа Верненского) 
+* [Зембицкий](https://github.com/lifeisdream/imperial_lab/wiki/Зембицкий) (Семиреченский район) 
+* [Лыкошин](https://github.com/lifeisdream/imperial_lab/wiki/Лыкошин) (Ташкент, Самаркандская обл.) 
+* [Гинс](https://github.com/lifeisdream/imperial_lab/wiki/Гинс) (Туркестан, Семиречье) 
+</details><details>
+<summary>Алтайский округ ведомства кабинета ЕИВ</summary>
+
+* [Арцишевский](https://github.com/lifeisdream/imperial_lab/wiki/Арцишевский) (Алтайский округ) 
+</details><details>
+<summary>Варшавская губерния</summary>
+
+* [Жебровский](https://github.com/lifeisdream/imperial_lab/wiki/Жебровский) (г. Блоня, 1889) 
+</details><details>
+<summary>Келецкая губерния</summary>
+
+* [Здзеховский](https://github.com/lifeisdream/imperial_lab/wiki/Здзеховский)
+</details><details>
+<summary>Санкт-Петербург</summary>
+
+* [Дорожинский](https://github.com/lifeisdream/imperial_lab/wiki/Дорожинский)
+* [Васильчиков](https://github.com/lifeisdream/imperial_lab/wiki/Васильчиков) (II отд. СЕИВК) 
+</details><details>
+<summary>Кавказ</summary>
+
+* [Васильчиков](https://github.com/lifeisdream/imperial_lab/wiki/Васильчиков) (комиссия по административному переустройству Закавказья) 
+</details></details>
+

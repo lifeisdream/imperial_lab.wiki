@@ -251,3 +251,65 @@ Welcome to the imperial_lab wiki!
 * [Попов](https://github.com/lifeisdream/imperial_lab/wiki/Попов)
 </details></details>
 
+<details>
+<summary>Эксперты по партиям</summary>
+
+ *** 
+
+
+<details>
+<summary>Народная воля</summary>
+
+* [Гауэнштейн](https://github.com/lifeisdream/imperial_lab/wiki/Гауэнштейн)
+</details><details>
+<summary>Чайковцы</summary>
+
+* [Клеменц](https://github.com/lifeisdream/imperial_lab/wiki/Клеменц)
+</details><details>
+<summary>Народные социалисты</summary>
+
+* [Петров](https://github.com/lifeisdream/imperial_lab/wiki/Петров)
+</details><details>
+<summary>Областники</summary>
+
+* [Петров](https://github.com/lifeisdream/imperial_lab/wiki/Петров)
+* [Гинс](https://github.com/lifeisdream/imperial_lab/wiki/Гинс)
+</details><details>
+<summary>РСДРП</summary>
+
+* [Юрцовский](https://github.com/lifeisdream/imperial_lab/wiki/Юрцовский) (1917) 
+* [Галинский](https://github.com/lifeisdream/imperial_lab/wiki/Галинский) (с 1905) 
+</details><details>
+<summary>ПСР</summary>
+
+* [Швецов](https://github.com/lifeisdream/imperial_lab/wiki/Швецов)
+</details><details>
+<summary>Конституционно-демократическая</summary>
+
+* [Скалозубов](https://github.com/lifeisdream/imperial_lab/wiki/Скалозубов)
+* [Виноградов](https://github.com/lifeisdream/imperial_lab/wiki/Виноградов)
+</details><details>
+<summary>Правый центр (1917 - )</summary>
+
+* [Кривошеин](https://github.com/lifeisdream/imperial_lab/wiki/Кривошеин)
+* [Тхоржевский](https://github.com/lifeisdream/imperial_lab/wiki/Тхоржевский)
+</details><details>
+<summary>Союз 17 октября</summary>
+
+* [Трегубов](https://github.com/lifeisdream/imperial_lab/wiki/Трегубов)
+* [Голицын](https://github.com/lifeisdream/imperial_lab/wiki/Голицын)
+* [Сувчинский](https://github.com/lifeisdream/imperial_lab/wiki/Сувчинский)
+</details><details>
+<summary>ВКП (б)</summary>
+
+* [Добецкий](https://github.com/lifeisdream/imperial_lab/wiki/Добецкий)
+</details><details>
+<summary>Союз политических ссыльных</summary>
+
+* [Галинский](https://github.com/lifeisdream/imperial_lab/wiki/Галинский)
+</details><details>
+<summary>Беспартиен</summary>
+
+* [Баранов](https://github.com/lifeisdream/imperial_lab/wiki/Баранов)
+</details></details>
+

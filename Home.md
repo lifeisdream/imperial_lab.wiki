@@ -44,7 +44,6 @@ Welcome to the imperial_lab wiki!
 
 <details>
 <summary>Московский университет</summary>
-
 * [Балкашин](https://github.com/lifeisdream/imperial_lab/wiki/Балкашин)
 * [Коншин](https://github.com/lifeisdream/imperial_lab/wiki/Коншин) (медицинский факультет) 
 * [Глинка](https://github.com/lifeisdream/imperial_lab/wiki/Глинка) (юридический ф-т) 

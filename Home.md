@@ -31,7 +31,7 @@ Welcome to the imperial_lab wiki!
 ||||[Станкевич](https://github.com/intmainreturn00/imperial_lab/wiki/Станкевич)||
 ||||[Старычевский](https://github.com/intmainreturn00/imperial_lab/wiki/Старычевский)||
 ||||[Шадзевич](https://github.com/intmainreturn00/imperial_lab/wiki/Шадзевич)||
-||||[Юхневич](https://github.com/intmainreturn00/imperial_lab/wiki/Юхневич)||
+||||[Юхневич](https://github.com/intmainreturn00/imperial_lab/wiki/Юхневич)
 </details>
 
 <details>

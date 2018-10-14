@@ -274,6 +274,7 @@ Welcome to the imperial_lab wiki!
 
 * [Петров](https://github.com/intmainreturn00/imperial_lab/wiki/Петров)
 * [Гинс](https://github.com/intmainreturn00/imperial_lab/wiki/Гинс)
+* [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский)
 </details><details>
 <summary>РСДРП</summary>
 

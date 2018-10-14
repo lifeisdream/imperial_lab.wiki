@@ -289,6 +289,7 @@ Welcome to the imperial_lab wiki!
 
 * [Скалозубов](https://github.com/intmainreturn00/imperial_lab/wiki/Скалозубов)
 * [Виноградов](https://github.com/intmainreturn00/imperial_lab/wiki/Виноградов)
+* [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский)
 </details><details>
 <summary>Правый центр (1917 - )</summary>
 

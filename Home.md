@@ -525,6 +525,7 @@ Welcome to the imperial_lab wiki!
 * [Нагнибеда](https://github.com/intmainreturn00/imperial_lab/wiki/Нагнибеда)
 * [Баранов](https://github.com/intmainreturn00/imperial_lab/wiki/Баранов) (1920 - 1929 зав. Каф. Экологии и географии растений) 
 * [Дорогостайский](https://github.com/intmainreturn00/imperial_lab/wiki/Дорогостайский)
+* [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский)
 </details><details>
 <summary>Омское сельскохозяйственное училище</summary>
 
@@ -611,11 +612,12 @@ Welcome to the imperial_lab wiki!
 * [Бржезинский](https://github.com/intmainreturn00/imperial_lab/wiki/Бржезинский) (ЧОП 8 кл. при ПУ) 
 * [Дуров](https://github.com/intmainreturn00/imperial_lab/wiki/Дуров)
 * [Ваганов](https://github.com/intmainreturn00/imperial_lab/wiki/Ваганов)
-* [Станкевич](https://github.com/intmainreturn00/imperial_lab/wiki/Станкевич) (в Кургане для содецствия крестьянам) 
+* [Станкевич](https://github.com/intmainreturn00/imperial_lab/wiki/Станкевич) (в Кургане для содействия крестьянам) 
 * [Половцев-мл.](https://github.com/intmainreturn00/imperial_lab/wiki/Половцев-мл.)
 * [Риттих](https://github.com/intmainreturn00/imperial_lab/wiki/Риттих) (ЧОП при ПУ) 
 * [Молодых](https://github.com/intmainreturn00/imperial_lab/wiki/Молодых) (ЧОП по перес. Делам при Ирк. Г-г) 
 * [Сувчинский](https://github.com/intmainreturn00/imperial_lab/wiki/Сувчинский) (при МВД) 
+* [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский) при Тобольском губернаторе
 </details><details>
 <summary>Общество любителей исследования Алтая</summary>
 
@@ -634,6 +636,7 @@ Welcome to the imperial_lab wiki!
 <summary>Крестьянский начальник</summary>
 
 * [Варпаховский](https://github.com/intmainreturn00/imperial_lab/wiki/Варпаховский) (Посьетский участок) 
+* [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский) Председатель уездного съезда крестьянских начальников
 </details><details>
 <summary>Сибирское общество техников</summary>
 
@@ -705,6 +708,7 @@ Welcome to the imperial_lab wiki!
 * [Нагнибеда](https://github.com/intmainreturn00/imperial_lab/wiki/Нагнибеда) (Томский переселенчнский район) 
 * [Гинс](https://github.com/intmainreturn00/imperial_lab/wiki/Гинс) (Омск) 
 * [Гружевский](https://github.com/intmainreturn00/imperial_lab/wiki/Гружевский) (Зима) 
+* [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский) (Тобольск, Томск, Омск, Новосибирск)  
 </details><details>
 <summary>Восточная Сибирь - Иркутское генерал-губернаторство</summary>
 
@@ -713,6 +717,7 @@ Welcome to the imperial_lab wiki!
 * [Гружевский](https://github.com/intmainreturn00/imperial_lab/wiki/Гружевский) (Иркутск) 
 * [Бронштейн](https://github.com/intmainreturn00/imperial_lab/wiki/Бронштейн) (Иркутская КПП, землемер Бурнаркомзем) 
 * [Кокоулин](https://github.com/intmainreturn00/imperial_lab/wiki/Кокоулин) (Иркутская партия) 
+* [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский) (Иркутский уезд) 
 </details><details>
 <summary>Дальний Восток - Приамурское генерал-губернаторство</summary>
 
@@ -720,7 +725,8 @@ Welcome to the imperial_lab wiki!
 * [Рубинский](https://github.com/intmainreturn00/imperial_lab/wiki/Рубинский) (Никольско-Уссурийский подрайон) 
 * [Головачев](https://github.com/intmainreturn00/imperial_lab/wiki/Головачев) (производитель землеустроительных работ в Енис. Губ., зав. Перес. р-ном в Заб. Обл.) 
 * [Буссе](https://github.com/intmainreturn00/imperial_lab/wiki/Буссе) (Южно-Уссурийский край, Приморская область) 
-* [Варпаховский](https://github.com/intmainreturn00/imperial_lab/wiki/Варпаховский) (Южно-Уссурийское переселенческое управление, и.д. землемера, 1896; землемер, 1899; ст. землемер, 1902;  крестьянский начальник в Посьетском участке, 1905.) 
+* [Варпаховский](https://github.com/intmainreturn00/imperial_lab/wiki/Варпаховский) (Южно-Уссурийское переселенческое управление, и.д. землемера, 1896; землемер, 1899; ст. землемер, 1902;  крестьянский начальник в Посьетском участке, 1905)
+* [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский) Владивосток, Сахалин 
 </details><details>
 <summary>Степной край</summary>
 

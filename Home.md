@@ -363,6 +363,7 @@ Welcome to the imperial_lab wiki!
 * [Риттих](https://github.com/intmainreturn00/imperial_lab/wiki/Риттих) (Министр) 
 * [Кублицкий-Пиоттух](https://github.com/intmainreturn00/imperial_lab/wiki/Кублицкий-Пиоттух) (с 1904 директор Департамента государственных земельных имуществ; 1905 - 1914 Лесной департамент) 
 * [Жилинский](https://github.com/intmainreturn00/imperial_lab/wiki/Жилинский) (член совета МГИ, управляющий отделом зем. Улучшений МГИ) 
+* [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский)
 </details><details>
 <summary>Главное управление землеустройства и земледелия</summary>
 

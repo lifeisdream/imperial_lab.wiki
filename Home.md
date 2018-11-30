@@ -212,7 +212,9 @@ Welcome to the imperial_lab wiki!
 <summary>Киевский университет</summary>
 
 * [Романов](https://github.com/intmainreturn00/imperial_lab/wiki/Романов) (юридический ф-т) 
+* [Ямзин](https://github.com/intmainreturn00/imperial_lab/wiki/Ямзин) (юридический ф-т) 
 </details><details>
+
 <summary>Императорское училище правоведения</summary>
 
 * [Савич](https://github.com/intmainreturn00/imperial_lab/wiki/Савич)

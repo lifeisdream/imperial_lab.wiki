@@ -370,6 +370,7 @@ Welcome to the imperial_lab wiki!
 * [Кублицкий-Пиоттух](https://github.com/intmainreturn00/imperial_lab/wiki/Кублицкий-Пиоттух) (с 1904 директор Департамента государственных земельных имуществ; 1905 - 1914 Лесной департамент) 
 * [Жилинский](https://github.com/intmainreturn00/imperial_lab/wiki/Жилинский) (член совета МГИ, управляющий отделом зем. Улучшений МГИ) 
 * [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский)
+* [Ямзин](https://github.com/intmainreturn00/imperial_lab/wiki/Ямзин)  
 </details><details>
 <summary>Главное управление землеустройства и земледелия</summary>
 
@@ -526,7 +527,7 @@ Welcome to the imperial_lab wiki!
 * [Варпаховский](https://github.com/intmainreturn00/imperial_lab/wiki/Варпаховский) (Южно-Уссурийское ПУ, землемер, ст. землемер;) 
 * [Кокоулин](https://github.com/intmainreturn00/imperial_lab/wiki/Кокоулин) (Помощник зав. Ирк. Перес. Районом) 
 </details><details>
-<summary>Сибирский институт сельского хозяйства и лесоводста / ОмСХИ</summary>
+<summary>Сибирский институт сельского хозяйства и лесоводства / ОмСХИ</summary>
 
 * [Нагнибеда](https://github.com/intmainreturn00/imperial_lab/wiki/Нагнибеда)
 * [Баранов](https://github.com/intmainreturn00/imperial_lab/wiki/Баранов) (1920 - 1929 зав. Каф. Экологии и географии растений) 
@@ -636,6 +637,7 @@ Welcome to the imperial_lab wiki!
 <summary>Государственного колонизационного научно-исследовательского института</summary>
 
 * [Лубны-Герцык](https://github.com/intmainreturn00/imperial_lab/wiki/Лубны-Герцык) (отд. Миграционных и колонизационных процессов) 
+* [Ямзин](https://github.com/intmainreturn00/imperial_lab/wiki/Ямзин) 
 </details><details>
 <summary>Миссионер РПЦ</summary>
 
@@ -657,6 +659,10 @@ Welcome to the imperial_lab wiki!
 <summary>Лесной институт</summary>
 
 * [Кублицкий-Пиоттух](https://github.com/intmainreturn00/imperial_lab/wiki/Кублицкий-Пиоттух)
+</details><details>
+<summary>Московский межевой институт</summary>
+
+* [Ямзин](https://github.com/intmainreturn00/imperial_lab/wiki/Ямзин)
 </details><details>
 <summary>Институт исследования Сибири</summary>
 

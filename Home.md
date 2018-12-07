@@ -83,7 +83,8 @@ Welcome to the imperial_lab wiki!
 
 * [Клеменц](https://github.com/intmainreturn00/imperial_lab/wiki/Клеменц) (физ.-мат. ф-т) 
 * [Поплавский](https://github.com/intmainreturn00/imperial_lab/wiki/Поплавский) (естественное отделение физ.-мат. Ф-т) 
-* [Баранов](https://github.com/intmainreturn00/imperial_lab/wiki/Баранов) (естественное отделение физ.-мат. Ф-т) 
+* [Баранов](https://github.com/intmainreturn00/imperial_lab/wiki/Баранов) (естественное отделение физ.-мат. Ф-т)
+* [Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов)  
 </details><details>
 <summary>Томский университет</summary>
 
@@ -200,6 +201,18 @@ Welcome to the imperial_lab wiki!
 
 * [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский)
 </details><details>
+<summary>Дерптский университет</summary>
+
+[Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов)
+</details><details> 
+<summary>Лейпцигский университет</summary>
+
+[Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов)
+</details><details>
+<summary>Мюнхенский университет</summary>
+
+[Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов)
+</details><details>  
 <summary>Реальное училище</summary>
 
 * [Петров](https://github.com/intmainreturn00/imperial_lab/wiki/Петров)
@@ -218,12 +231,6 @@ Welcome to the imperial_lab wiki!
 <summary>Императорское училище правоведения</summary>
 
 * [Савич](https://github.com/intmainreturn00/imperial_lab/wiki/Савич)
-</details><details>
-<summary>Казанский университет</summary>
-
-* [Клеменц](https://github.com/intmainreturn00/imperial_lab/wiki/Клеменц) (физ.-мат. ф-т) 
-* [Поплавский](https://github.com/intmainreturn00/imperial_lab/wiki/Поплавский) (естественное отделение физ.-мат. Ф-т) 
-* [Баранов](https://github.com/intmainreturn00/imperial_lab/wiki/Баранов) (естественное отделение физ.-мат. Ф-т) 
 </details><details>
 <summary>Новороссийский университет</summary>
 
@@ -419,7 +426,8 @@ Welcome to the imperial_lab wiki!
 * [Бронштейн](https://github.com/intmainreturn00/imperial_lab/wiki/Бронштейн) (Забгуб.стат. бюро (демографическая перепись); чертежник забгубземуправлении) 
 * [Швецов](https://github.com/intmainreturn00/imperial_lab/wiki/Швецов)
 * [Скалозубов](https://github.com/intmainreturn00/imperial_lab/wiki/Скалозубов) (зав. Перм. Стат. Бюро) 
-* [Зверев](https://github.com/intmainreturn00/imperial_lab/wiki/Зверев) (С 1895 г. Барнаул; 1922 Том. Губ. Стат. Бюро) 
+* [Зверев](https://github.com/intmainreturn00/imperial_lab/wiki/Зверев) (С 1895 г. Барнаул; 1922 Том. Губ. Стат. Бюро)
+* [Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов) 
 </details><details>
 <summary>Войсковое хозяйственное правление</summary>
 
@@ -503,6 +511,7 @@ Welcome to the imperial_lab wiki!
 * [Григорьев](https://github.com/intmainreturn00/imperial_lab/wiki/Григорьев) (Красноярский отдел) 
 * [Духович](https://github.com/intmainreturn00/imperial_lab/wiki/Духович) (Томский отдел)
 * [Барышевцев](https://github.com/intmainreturn00/imperial_lab/wiki/Барышевцев) (Омское отделение) 
+* [Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов)
 </details><details>
 <summary>Горное управление</summary>
 
@@ -512,6 +521,7 @@ Welcome to the imperial_lab wiki!
 
 * [Биллевич](https://github.com/intmainreturn00/imperial_lab/wiki/Биллевич) (Естественно-научный музей при Парабельском опытном поле; (Заведующий Нарымским окружным музеем краеведения)) 
 * [Головачев](https://github.com/intmainreturn00/imperial_lab/wiki/Головачев) (руководитель читинского краеведческого музея (1904 - 1914)) 
+* [Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов) (Минусинский музей)
 </details><details>
 <summary>Землеотводные и ПУ отделами переселенческого управления</summary>
 
@@ -534,6 +544,7 @@ Welcome to the imperial_lab wiki!
 * [Дорогостайский](https://github.com/intmainreturn00/imperial_lab/wiki/Дорогостайский)
 * [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский)
 * [Барышевцев](https://github.com/intmainreturn00/imperial_lab/wiki/Барышевцев)
+* [Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов) курсы
 </details><details>
 <summary>Омское сельскохозяйственное училище</summary>
 
@@ -547,6 +558,10 @@ Welcome to the imperial_lab wiki!
 <summary>Отдел земледелия и колонизации ЗС комиссариата</summary>
 
 * [Петров](https://github.com/intmainreturn00/imperial_lab/wiki/Петров) (заведующий) 
+</details><details>
+<summary>Наркомзем</summary>
+
+* [Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов)
 </details><details>
 <summary>Министерство земледелия Временного Сибирского правительства</summary>
 
@@ -634,7 +649,7 @@ Welcome to the imperial_lab wiki!
 * [Зверев](https://github.com/intmainreturn00/imperial_lab/wiki/Зверев)
 * [Кублицкий-Пиоттух](https://github.com/intmainreturn00/imperial_lab/wiki/Кублицкий-Пиоттух)
 </details><details>
-<summary>Государственного колонизационного научно-исследовательского института</summary>
+<summary>Государственный колонизационный научно-исследовательский институт</summary>
 
 * [Лубны-Герцык](https://github.com/intmainreturn00/imperial_lab/wiki/Лубны-Герцык) (отд. Миграционных и колонизационных процессов) 
 * [Ямзин](https://github.com/intmainreturn00/imperial_lab/wiki/Ямзин) 

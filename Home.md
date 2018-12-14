@@ -460,6 +460,7 @@ Welcome to the imperial_lab wiki!
 * [Баранов](https://github.com/intmainreturn00/imperial_lab/wiki/Баранов) (ЗСО РГО) 
 * [Дорогостайский](https://github.com/intmainreturn00/imperial_lab/wiki/Дорогостайский)
 * [Барышевцев](https://github.com/intmainreturn00/imperial_lab/wiki/Барышевцев)
+* [Скалозубов](https://github.com/intmainreturn00/imperial_lab/wiki/Скалозубов) 
 </details><details>
 <summary>Императорское общество любителей естествознания и этнографии</summary>
 
@@ -522,6 +523,7 @@ Welcome to the imperial_lab wiki!
 * [Биллевич](https://github.com/intmainreturn00/imperial_lab/wiki/Биллевич) (Естественно-научный музей при Парабельском опытном поле; (Заведующий Нарымским окружным музеем краеведения)) 
 * [Головачев](https://github.com/intmainreturn00/imperial_lab/wiki/Головачев) (руководитель читинского краеведческого музея (1904 - 1914)) 
 * [Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов) (Минусинский музей)
+* [Скалозубов](https://github.com/intmainreturn00/imperial_lab/wiki/Скалозубов) 
 </details><details>
 <summary>Землеотводные и ПУ отделами переселенческого управления</summary>
 
@@ -739,7 +741,8 @@ Welcome to the imperial_lab wiki!
 * [Гинс](https://github.com/intmainreturn00/imperial_lab/wiki/Гинс) (Омск) 
 * [Гружевский](https://github.com/intmainreturn00/imperial_lab/wiki/Гружевский) (Зима) 
 * [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский) (Тобольск, Томск, Омск, Новосибирск)
-* [Барышевцев](https://github.com/intmainreturn00/imperial_lab/wiki/Барышевцев)  
+* [Барышевцев](https://github.com/intmainreturn00/imperial_lab/wiki/Барышевцев)
+* [Скалозубов](https://github.com/intmainreturn00/imperial_lab/wiki/Скалозубов)   
 </details><details>
 <summary>Восточная Сибирь - Иркутское генерал-губернаторство</summary>
 
@@ -798,4 +801,3 @@ Welcome to the imperial_lab wiki!
 
 * [Васильчиков](https://github.com/intmainreturn00/imperial_lab/wiki/Васильчиков) (комиссия по административному переустройству Закавказья) 
 </details></details>
-

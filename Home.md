@@ -392,7 +392,8 @@ Welcome to the imperial_lab wiki!
 * [Сборовский](https://github.com/intmainreturn00/imperial_lab/wiki/Сборовский) (производитель работ Томский район) 
 * [Биллевич](https://github.com/intmainreturn00/imperial_lab/wiki/Биллевич) (непр. Член, председатель Красноуфимской землеустроительной комиссии) 
 * [Верниковский](https://github.com/intmainreturn00/imperial_lab/wiki/Верниковский) (Томский поземельно-устроительный отряд: топограф, начальник съемочного отделения;) 
-* [фон Штейн](https://github.com/intmainreturn00/imperial_lab/wiki/фон Штейн) (Зав. Пер. делом в Акмолинском районе) 
+* [Штейн](https://github.com/intmainreturn00/imperial_lab/wiki/Штейн) (Зав. Пер. делом в Акмолинском районе) 
+* [Ярмош](https://github.com/intmainreturn00/imperial_lab/wiki/Ярмош) (помощник Зав. Пер. делом в Акмолинском районе)
 * [Александровский](https://github.com/intmainreturn00/imperial_lab/wiki/Александровский) (Том., Тоб., районы) 
 * [Грудинин](https://github.com/intmainreturn00/imperial_lab/wiki/Грудинин) (Зав. Красноярской ПУП) 
 * [Зембицкий](https://github.com/intmainreturn00/imperial_lab/wiki/Зембицкий) (топограф Семиреченской временной партии для заготовления переселенческих участков; зав. Водворением в Петропавл. Уезде; зав. Перес. Делом Атбасарского уезда) 
@@ -572,6 +573,7 @@ Welcome to the imperial_lab wiki!
 
 * [Петров](https://github.com/intmainreturn00/imperial_lab/wiki/Петров) (управляющий)
 * [Барышевцев](https://github.com/intmainreturn00/imperial_lab/wiki/Барышевцев) 
+* [Ярмош](https://github.com/intmainreturn00/imperial_lab/wiki/Ярмош) (товарищ министра)
 </details><details>
 <summary>Министерство земледелия при Колчаке</summary>
 

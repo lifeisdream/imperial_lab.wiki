@@ -136,6 +136,7 @@ Welcome to the imperial_lab wiki!
 * [Гауэнштейн](https://github.com/intmainreturn00/imperial_lab/wiki/Гауэнштейн) (Петровско-Разумовская сх академия, Лесная академия в Германии) 
 * [Кокоулин](https://github.com/intmainreturn00/imperial_lab/wiki/Кокоулин) (Пг лесной ин-т)
 * [Барышевцев](https://github.com/intmainreturn00/imperial_lab/wiki/Барышевцев) (СПб лесной ин-т) 
+* [Плодовский](https://github.com/intmainreturn00/imperial_lab/wiki/Плодовский) (Петровско-Разумовская сх академия)
 </details><details>
 <summary>Гимназия</summary>
 
@@ -547,10 +548,12 @@ Welcome to the imperial_lab wiki!
 * [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский)
 * [Барышевцев](https://github.com/intmainreturn00/imperial_lab/wiki/Барышевцев)
 * [Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов) курсы
+* [Плодовский](https://github.com/intmainreturn00/imperial_lab/wiki/Плодовский)
 </details><details>
 <summary>Омское сельскохозяйственное училище</summary>
 
 * [Петров](https://github.com/intmainreturn00/imperial_lab/wiki/Петров) (с 1915) 
+* [Плодовский](https://github.com/intmainreturn00/imperial_lab/wiki/Плодовский) 
 </details><details>
 <summary>Омский политехнический институт</summary>
 
@@ -572,7 +575,8 @@ Welcome to the imperial_lab wiki!
 </details><details>
 <summary>Министерство земледелия при Колчаке</summary>
 
-* [Петров](https://github.com/intmainreturn00/imperial_lab/wiki/Петров) (министр) 
+* [Петров](https://github.com/intmainreturn00/imperial_lab/wiki/Петров) (министр)
+* [Плодовский](https://github.com/intmainreturn00/imperial_lab/wiki/Плодовский) 
 </details><details>
 <summary>Сибирская (ЗС) краевая плановая комиссия</summary>
 

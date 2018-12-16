@@ -552,6 +552,7 @@ Welcome to the imperial_lab wiki!
 * [Барышевцев](https://github.com/intmainreturn00/imperial_lab/wiki/Барышевцев)
 * [Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов) курсы
 * [Плодовский](https://github.com/intmainreturn00/imperial_lab/wiki/Плодовский)
+* [Кокоулин](https://github.com/intmainreturn00/imperial_lab/wiki/Кокоулин) 
 </details><details>
 <summary>Омское сельскохозяйственное училище</summary>
 

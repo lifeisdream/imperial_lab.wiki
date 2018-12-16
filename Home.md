@@ -242,6 +242,7 @@ Welcome to the imperial_lab wiki!
 
 * [Августовский](https://github.com/intmainreturn00/imperial_lab/wiki/Августовский)
 * [Варпаховский](https://github.com/intmainreturn00/imperial_lab/wiki/Варпаховский)
+* [Жизневский](https://github.com/intmainreturn00/imperial_lab/wiki/Жизневский)
 </details><details>
 <summary>Императорский Александровский лицей</summary>
 
@@ -326,6 +327,7 @@ Welcome to the imperial_lab wiki!
 <summary>Беспартиен</summary>
 
 * [Баранов](https://github.com/intmainreturn00/imperial_lab/wiki/Баранов)
+* [Жизневский](https://github.com/intmainreturn00/imperial_lab/wiki/Жизневский)
 </details></details>
 
 <details>
@@ -388,7 +390,7 @@ Welcome to the imperial_lab wiki!
 </details><details>
 <summary>Переселенческие, землеустроительные, поземельно-устроительные партии</summary>
 
-* [Лавановский](https://github.com/intmainreturn00/imperial_lab/wiki/Лавановский) (Зав. Петропавловсим ПП) 
+* [Лавановский](https://github.com/intmainreturn00/imperial_lab/wiki/Лавановский) (Зав. Петропавловским ПП) 
 * [Дорожинский](https://github.com/intmainreturn00/imperial_lab/wiki/Дорожинский)
 * [Сборовский](https://github.com/intmainreturn00/imperial_lab/wiki/Сборовский) (производитель работ Томский район) 
 * [Биллевич](https://github.com/intmainreturn00/imperial_lab/wiki/Биллевич) (непр. Член, председатель Красноуфимской землеустроительной комиссии) 
@@ -405,6 +407,7 @@ Welcome to the imperial_lab wiki!
 * [Гауэнштейн](https://github.com/intmainreturn00/imperial_lab/wiki/Гауэнштейн) (Инструктор по лесорасчистке Омской ПП) 
 * [Кокоулин](https://github.com/intmainreturn00/imperial_lab/wiki/Кокоулин) (производитель работ) 
 * [Баранов](https://github.com/intmainreturn00/imperial_lab/wiki/Баранов) (Омская ПП, 1926) 
+* [Жизневский](https://github.com/intmainreturn00/imperial_lab/wiki/Жизневский), землемер, производитель работ, зав. Ирк.ПП
 </details><details>
 <summary>Главное управление Западной Сибири</summary>
 
@@ -763,7 +766,8 @@ Welcome to the imperial_lab wiki!
 * [Гружевский](https://github.com/intmainreturn00/imperial_lab/wiki/Гружевский) (Иркутск) 
 * [Бронштейн](https://github.com/intmainreturn00/imperial_lab/wiki/Бронштейн) (Иркутская КПП, землемер Бурнаркомзем) 
 * [Кокоулин](https://github.com/intmainreturn00/imperial_lab/wiki/Кокоулин) (Иркутская партия) 
-* [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский) (Иркутский уезд) 
+* [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский) (Иркутский уезд)
+* [Жизневский](https://github.com/intmainreturn00/imperial_lab/wiki/Жизневский) 
 </details><details>
 <summary>Дальний Восток - Приамурское генерал-губернаторство</summary>
 

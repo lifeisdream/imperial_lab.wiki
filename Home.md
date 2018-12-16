@@ -179,7 +179,8 @@ Welcome to the imperial_lab wiki!
 </details><details>
 <summary>Горный институт</summary>
 
-* [Сборовский](https://github.com/intmainreturn00/imperial_lab/wiki/Сборовский) (Горный институт имп. Екатерины II СПб.) 
+* [Сборовский](https://github.com/intmainreturn00/imperial_lab/wiki/Сборовский) (Горный институт имп. Екатерины II СПб.)
+* [Лыщинский](https://github.com/intmainreturn00/imperial_lab/wiki/Лыщинский) 
 </details><details>
 <summary>Земледельческие / земельные училища</summary>
 
@@ -539,7 +540,8 @@ Welcome to the imperial_lab wiki!
 * [Бронштейн](https://github.com/intmainreturn00/imperial_lab/wiki/Бронштейн) (практикант, пом. Землемера) 
 * [Юрцовский](https://github.com/intmainreturn00/imperial_lab/wiki/Юрцовский) (производство сх переписи при Тоб. ПУ (1916 - 1917).) 
 * [Варпаховский](https://github.com/intmainreturn00/imperial_lab/wiki/Варпаховский) (Южно-Уссурийское ПУ, землемер, ст. землемер;) 
-* [Кокоулин](https://github.com/intmainreturn00/imperial_lab/wiki/Кокоулин) (Помощник зав. Ирк. Перес. Районом) 
+* [Кокоулин](https://github.com/intmainreturn00/imperial_lab/wiki/Кокоулин) (Помощник зав. Ирк. Перес. Районом)
+* [Лыщинский](https://github.com/intmainreturn00/imperial_lab/wiki/Лыщинский)(Инженер-гидротехник) 
 </details><details>
 <summary>Сибирский институт сельского хозяйства и лесоводства / ОмСХИ</summary>
 
@@ -555,6 +557,7 @@ Welcome to the imperial_lab wiki!
 
 * [Петров](https://github.com/intmainreturn00/imperial_lab/wiki/Петров) (с 1915) 
 * [Плодовский](https://github.com/intmainreturn00/imperial_lab/wiki/Плодовский) 
+* [Лыщинский](https://github.com/intmainreturn00/imperial_lab/wiki/Лыщинский)
 </details><details>
 <summary>Омский политехнический институт</summary>
 
@@ -650,6 +653,7 @@ Welcome to the imperial_lab wiki!
 * [Молодых](https://github.com/intmainreturn00/imperial_lab/wiki/Молодых) (ЧОП по перес. Делам при Ирк. Г-г) 
 * [Сувчинский](https://github.com/intmainreturn00/imperial_lab/wiki/Сувчинский) (при МВД) 
 * [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский) при Тобольском губернаторе
+* [Лыщинский](https://github.com/intmainreturn00/imperial_lab/wiki/Лыщинский) (ЧОП 7 кл. при ПУ) 
 </details><details>
 <summary>Общество любителей исследования Алтая</summary>
 
@@ -748,7 +752,8 @@ Welcome to the imperial_lab wiki!
 * [Гружевский](https://github.com/intmainreturn00/imperial_lab/wiki/Гружевский) (Зима) 
 * [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский) (Тобольск, Томск, Омск, Новосибирск)
 * [Барышевцев](https://github.com/intmainreturn00/imperial_lab/wiki/Барышевцев)
-* [Скалозубов](https://github.com/intmainreturn00/imperial_lab/wiki/Скалозубов)   
+* [Скалозубов](https://github.com/intmainreturn00/imperial_lab/wiki/Скалозубов)  
+* [Лыщинский](https://github.com/intmainreturn00/imperial_lab/wiki/Лыщинский) 
 </details><details>
 <summary>Восточная Сибирь - Иркутское генерал-губернаторство</summary>
 
@@ -777,7 +782,8 @@ Welcome to the imperial_lab wiki!
 * [Сборовский](https://github.com/intmainreturn00/imperial_lab/wiki/Сборовский)
 * [Добецкий](https://github.com/intmainreturn00/imperial_lab/wiki/Добецкий) (Омская ПП) 
 * [Кордо](https://github.com/intmainreturn00/imperial_lab/wiki/Кордо) (Омская ПП)
-* [Барышевцев](https://github.com/intmainreturn00/imperial_lab/wiki/Барышевцев) 
+* [Барышевцев](https://github.com/intmainreturn00/imperial_lab/wiki/Барышевцев)
+* [Лыщинский](https://github.com/intmainreturn00/imperial_lab/wiki/Лыщинский) 
 </details><details>
 <summary>Туркестанское генерал-губернаторство</summary>
 

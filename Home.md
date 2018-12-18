@@ -408,6 +408,7 @@ Welcome to the imperial_lab wiki!
 * [Кокоулин](https://github.com/intmainreturn00/imperial_lab/wiki/Кокоулин) (производитель работ) 
 * [Баранов](https://github.com/intmainreturn00/imperial_lab/wiki/Баранов) (Омская ПП, 1926) 
 * [Жизневский](https://github.com/intmainreturn00/imperial_lab/wiki/Жизневский), землемер, производитель работ, зав. Ирк.ПП
+* [Кохлевский](https://github.com/intmainreturn00/imperial_lab/wiki/Кохлевский) (2 Тобольская, Ишимская ПУ)
 </details><details>
 <summary>Главное управление Западной Сибири</summary>
 
@@ -758,6 +759,7 @@ Welcome to the imperial_lab wiki!
 * [Барышевцев](https://github.com/intmainreturn00/imperial_lab/wiki/Барышевцев)
 * [Скалозубов](https://github.com/intmainreturn00/imperial_lab/wiki/Скалозубов)  
 * [Лыщинский](https://github.com/intmainreturn00/imperial_lab/wiki/Лыщинский) 
+* [Кохлевский](https://github.com/intmainreturn00/imperial_lab/wiki/Кохлевский)
 </details><details>
 <summary>Восточная Сибирь - Иркутское генерал-губернаторство</summary>
 

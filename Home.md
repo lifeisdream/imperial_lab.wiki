@@ -94,11 +94,12 @@ Welcome to the imperial_lab wiki!
 <summary>Академия Генерального штаба</summary>
 
 * [Попов](https://github.com/intmainreturn00/imperial_lab/wiki/Попов)
+* [Гейнс](https://github.com/intmainreturn00/imperial_lab/wiki/Гейнс) (Академия Генерального штаба (до 1865)) 
+* [Цитович](https://github.com/intmainreturn00/imperial_lab/wiki/Цитович) (Военная академия)
 </details><details>
 <summary>Кадетский корпус</summary>
 
-* [Гейнс](https://github.com/intmainreturn00/imperial_lab/wiki/Гейнс) (Академия Генерального штаба (до 1865)) 
-* [Цитович](https://github.com/intmainreturn00/imperial_lab/wiki/Цитович) (Военная академия) 
+* [Катанаев](https://github.com/intmainreturn00/imperial_lab/wiki/Катанаев) Омский кадетский корпус
 </details><details>
 <summary>Духовная академия</summary>
 
@@ -137,6 +138,7 @@ Welcome to the imperial_lab wiki!
 * [Кокоулин](https://github.com/intmainreturn00/imperial_lab/wiki/Кокоулин) (Пг лесной ин-т)
 * [Барышевцев](https://github.com/intmainreturn00/imperial_lab/wiki/Барышевцев) (СПб лесной ин-т) 
 * [Плодовский](https://github.com/intmainreturn00/imperial_lab/wiki/Плодовский) (Петровско-Разумовская сх академия)
+* [Катанаев](https://github.com/intmainreturn00/imperial_lab/wiki/Катанаев)
 </details><details>
 <summary>Гимназия</summary>
 
@@ -439,6 +441,7 @@ Welcome to the imperial_lab wiki!
 <summary>Войсковое хозяйственное правление</summary>
 
 * [Остафьев](https://github.com/intmainreturn00/imperial_lab/wiki/Остафьев)
+* [Катанаев](https://github.com/intmainreturn00/imperial_lab/wiki/Катанаев)
 </details><details>
 <summary>Государственная дума</summary>
 
@@ -468,6 +471,7 @@ Welcome to the imperial_lab wiki!
 * [Дорогостайский](https://github.com/intmainreturn00/imperial_lab/wiki/Дорогостайский)
 * [Барышевцев](https://github.com/intmainreturn00/imperial_lab/wiki/Барышевцев)
 * [Скалозубов](https://github.com/intmainreturn00/imperial_lab/wiki/Скалозубов) 
+* [Катанаев](https://github.com/intmainreturn00/imperial_lab/wiki/Катанаев)
 </details><details>
 <summary>Императорское общество любителей естествознания и этнографии</summary>
 
@@ -531,6 +535,7 @@ Welcome to the imperial_lab wiki!
 * [Головачев](https://github.com/intmainreturn00/imperial_lab/wiki/Головачев) (руководитель читинского краеведческого музея (1904 - 1914)) 
 * [Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов) (Минусинский музей)
 * [Скалозубов](https://github.com/intmainreturn00/imperial_lab/wiki/Скалозубов) 
+* [Катанаев](https://github.com/intmainreturn00/imperial_lab/wiki/Катанаев) Музей при ЗСО ИРГО
 </details><details>
 <summary>Землеотводные и ПУ отделами переселенческого управления</summary>
 
@@ -659,6 +664,7 @@ Welcome to the imperial_lab wiki!
 * [Сувчинский](https://github.com/intmainreturn00/imperial_lab/wiki/Сувчинский) (при МВД) 
 * [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский) при Тобольском губернаторе
 * [Лыщинский](https://github.com/intmainreturn00/imperial_lab/wiki/Лыщинский) (ЧОП 7 кл. при ПУ) 
+* [Катанаев](https://github.com/intmainreturn00/imperial_lab/wiki/Катанаев) (ЧОП при генерал-губернаторе ЗС)
 </details><details>
 <summary>Общество любителей исследования Алтая</summary>
 
@@ -760,6 +766,7 @@ Welcome to the imperial_lab wiki!
 * [Скалозубов](https://github.com/intmainreturn00/imperial_lab/wiki/Скалозубов)  
 * [Лыщинский](https://github.com/intmainreturn00/imperial_lab/wiki/Лыщинский) 
 * [Кохлевский](https://github.com/intmainreturn00/imperial_lab/wiki/Кохлевский)
+* [Катанаев](https://github.com/intmainreturn00/imperial_lab/wiki/Катанаев)
 </details><details>
 <summary>Восточная Сибирь - Иркутское генерал-губернаторство</summary>
 

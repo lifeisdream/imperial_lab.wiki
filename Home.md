@@ -32,6 +32,7 @@ Welcome to the imperial_lab wiki!
 ||||[Старычевский](https://github.com/intmainreturn00/imperial_lab/wiki/Старычевский)||
 ||||[Шадзевич](https://github.com/intmainreturn00/imperial_lab/wiki/Шадзевич)||
 ||||[Юхневич](https://github.com/intmainreturn00/imperial_lab/wiki/Юхневич)
+|[Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин)
 </details>
 
 <details>
@@ -52,6 +53,7 @@ Welcome to the imperial_lab wiki!
 * [Успенский](https://github.com/intmainreturn00/imperial_lab/wiki/Успенский) (юридический ф-т (не закончил)) 
 * [Лубны-Герцык](https://github.com/intmainreturn00/imperial_lab/wiki/Лубны-Герцык) (естественное отд., экономическое отделение) 
 * [Дорогостайский](https://github.com/intmainreturn00/imperial_lab/wiki/Дорогостайский) (естественное отделение физ.-мат. Ф-т) 
+* [Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин) (мед. ф-т, два курса)
 </details><details>
 <summary>Санкт-Петербургский университет</summary>
 
@@ -156,6 +158,7 @@ Welcome to the imperial_lab wiki!
 <summary>Демидовский юридический лицей</summary>
 
 * [Гурвич](https://github.com/intmainreturn00/imperial_lab/wiki/Гурвич)
+* [Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин)
 </details><details>
 <summary>Военные училища</summary>
 
@@ -277,6 +280,7 @@ Welcome to the imperial_lab wiki!
 <summary>Народная воля</summary>
 
 * [Гауэнштейн](https://github.com/intmainreturn00/imperial_lab/wiki/Гауэнштейн)
+* [Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин)
 </details><details>
 <summary>Чайковцы</summary>
 
@@ -437,6 +441,7 @@ Welcome to the imperial_lab wiki!
 * [Скалозубов](https://github.com/intmainreturn00/imperial_lab/wiki/Скалозубов) (зав. Перм. Стат. Бюро) 
 * [Зверев](https://github.com/intmainreturn00/imperial_lab/wiki/Зверев) (С 1895 г. Барнаул; 1922 Том. Губ. Стат. Бюро)
 * [Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов) 
+* [Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин) (Сем. области)
 </details><details>
 <summary>Войсковое хозяйственное правление</summary>
 
@@ -472,6 +477,7 @@ Welcome to the imperial_lab wiki!
 * [Барышевцев](https://github.com/intmainreturn00/imperial_lab/wiki/Барышевцев)
 * [Скалозубов](https://github.com/intmainreturn00/imperial_lab/wiki/Скалозубов) 
 * [Катанаев](https://github.com/intmainreturn00/imperial_lab/wiki/Катанаев)
+* [Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин)
 </details><details>
 <summary>Императорское общество любителей естествознания и этнографии</summary>
 
@@ -536,6 +542,7 @@ Welcome to the imperial_lab wiki!
 * [Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов) (Минусинский музей)
 * [Скалозубов](https://github.com/intmainreturn00/imperial_lab/wiki/Скалозубов) 
 * [Катанаев](https://github.com/intmainreturn00/imperial_lab/wiki/Катанаев) Музей при ЗСО ИРГО
+* [Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин)
 </details><details>
 <summary>Землеотводные и ПУ отделами переселенческого управления</summary>
 

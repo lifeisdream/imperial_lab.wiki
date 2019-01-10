@@ -347,6 +347,7 @@ Welcome to the imperial_lab wiki!
 |[Дорожинский](https://github.com/intmainreturn00/imperial_lab/wiki/Дорожинский)|[Жебровский](https://github.com/intmainreturn00/imperial_lab/wiki/Жебровский)
 |[Здзеховский](https://github.com/intmainreturn00/imperial_lab/wiki/Здзеховский)|[Зембицкий](https://github.com/intmainreturn00/imperial_lab/wiki/Зембицкий)
 |[Сувчинский](https://github.com/intmainreturn00/imperial_lab/wiki/Сувчинский)|
+|[Сборовский](https://github.com/intmainreturn00/imperial_lab/wiki/Сборовский)|
 </details>
 
 <details>
@@ -543,6 +544,7 @@ Welcome to the imperial_lab wiki!
 * [Скалозубов](https://github.com/intmainreturn00/imperial_lab/wiki/Скалозубов) 
 * [Катанаев](https://github.com/intmainreturn00/imperial_lab/wiki/Катанаев) Музей при ЗСО ИРГО
 * [Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин)
+* [Сборовский](https://github.com/intmainreturn00/imperial_lab/wiki/Сборовский) Музей переселения при СИОТ
 </details><details>
 <summary>Землеотводные и ПУ отделами переселенческого управления</summary>
 
@@ -569,6 +571,7 @@ Welcome to the imperial_lab wiki!
 * [Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов) курсы
 * [Плодовский](https://github.com/intmainreturn00/imperial_lab/wiki/Плодовский)
 * [Кокоулин](https://github.com/intmainreturn00/imperial_lab/wiki/Кокоулин) 
+* [Сборовский](https://github.com/intmainreturn00/imperial_lab/wiki/Сборовский)
 </details><details>
 <summary>Омское сельскохозяйственное училище</summary>
 
@@ -697,6 +700,7 @@ Welcome to the imperial_lab wiki!
 <summary>Сибирское общество техников</summary>
 
 * [Галинский](https://github.com/intmainreturn00/imperial_lab/wiki/Галинский)
+* [Сборовский](https://github.com/intmainreturn00/imperial_lab/wiki/Сборовский)
 </details><details>
 <summary>Комиссия М.С. Каханова</summary>
 

@@ -8,7 +8,7 @@ Welcome to the imperial_lab wiki!
 |[Баранов](https://github.com/intmainreturn00/imperial_lab/wiki/Баранов)|[Букейханов](https://github.com/intmainreturn00/imperial_lab/wiki/Букейханов)|[Бронштейн](https://github.com/intmainreturn00/imperial_lab/wiki/Бронштейн)|[Волк](https://github.com/intmainreturn00/imperial_lab/wiki/Волк)|[Дюжарден](https://github.com/intmainreturn00/imperial_lab/wiki/Дюжарден)|[Крафт](https://github.com/intmainreturn00/imperial_lab/wiki/Крафт)
 |[Васильчиков](https://github.com/intmainreturn00/imperial_lab/wiki/Васильчиков)||[Гурвич](https://github.com/intmainreturn00/imperial_lab/wiki/Гурвич)|[Галинский](https://github.com/intmainreturn00/imperial_lab/wiki/Галинский)||
 |[Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин)||[Кроль](https://github.com/intmainreturn00/imperial_lab/wiki/Кроль)|[Гижинский](https://github.com/intmainreturn00/imperial_lab/wiki/Гижинский)||
-||||[Гружевский](https://github.com/intmainreturn00/imperial_lab/wiki/Гружевский)||
+[Татищев](https://github.com/intmainreturn00/imperial_lab/wiki/Татищев)|||[Гружевский](https://github.com/intmainreturn00/imperial_lab/wiki/Гружевский)||
 ||||[Дивиш](https://github.com/intmainreturn00/imperial_lab/wiki/Дивиш)||
 ||||[Жилинский](https://github.com/intmainreturn00/imperial_lab/wiki/Жилинский)||
 ||||[Карпович](https://github.com/intmainreturn00/imperial_lab/wiki/Карпович)||
@@ -32,7 +32,7 @@ Welcome to the imperial_lab wiki!
 ||||[Старычевский](https://github.com/intmainreturn00/imperial_lab/wiki/Старычевский)||
 ||||[Шадзевич](https://github.com/intmainreturn00/imperial_lab/wiki/Шадзевич)||
 ||||[Юхневич](https://github.com/intmainreturn00/imperial_lab/wiki/Юхневич)
-|[Татищев](https://github.com/intmainreturn00/imperial_lab/wiki/Татищев)
+
 
 </details>
 

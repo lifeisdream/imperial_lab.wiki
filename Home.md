@@ -32,7 +32,7 @@ Welcome to the imperial_lab wiki!
 ||||[Старычевский](https://github.com/intmainreturn00/imperial_lab/wiki/Старычевский)||
 ||||[Шадзевич](https://github.com/intmainreturn00/imperial_lab/wiki/Шадзевич)||
 ||||[Юхневич](https://github.com/intmainreturn00/imperial_lab/wiki/Юхневич)
-|[Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин)
+|[Татищев](https://github.com/intmainreturn00/imperial_lab/wiki/Татищев)
 
 </details>
 

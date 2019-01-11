@@ -33,6 +33,7 @@ Welcome to the imperial_lab wiki!
 ||||[Шадзевич](https://github.com/intmainreturn00/imperial_lab/wiki/Шадзевич)||
 ||||[Юхневич](https://github.com/intmainreturn00/imperial_lab/wiki/Юхневич)
 |[Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин)
+
 </details>
 
 <details>
@@ -348,6 +349,7 @@ Welcome to the imperial_lab wiki!
 |[Здзеховский](https://github.com/intmainreturn00/imperial_lab/wiki/Здзеховский)|[Зембицкий](https://github.com/intmainreturn00/imperial_lab/wiki/Зембицкий)
 |[Сувчинский](https://github.com/intmainreturn00/imperial_lab/wiki/Сувчинский)|
 |[Сборовский](https://github.com/intmainreturn00/imperial_lab/wiki/Сборовский)|
+|[Татищев](https://github.com/intmainreturn00/imperial_lab/wiki/Татищев)
 </details>
 
 <details>
@@ -367,6 +369,7 @@ Welcome to the imperial_lab wiki!
 * [Яхонтов](https://github.com/intmainreturn00/imperial_lab/wiki/Яхонтов) (пом. Нач. ПУ) 
 * [Чиркин](https://github.com/intmainreturn00/imperial_lab/wiki/Чиркин) (начальник ПУ 1916 - 1917) 
 * [Сувчинский](https://github.com/intmainreturn00/imperial_lab/wiki/Сувчинский)
+|[Татищев](https://github.com/intmainreturn00/imperial_lab/wiki/Татищев) (помощник делопроизводителя, помощник начальника ПУ)
 </details><details>
 <summary>Земский отдел МВД</summary>
 
@@ -416,6 +419,7 @@ Welcome to the imperial_lab wiki!
 * [Баранов](https://github.com/intmainreturn00/imperial_lab/wiki/Баранов) (Омская ПП, 1926) 
 * [Жизневский](https://github.com/intmainreturn00/imperial_lab/wiki/Жизневский), землемер, производитель работ, зав. Ирк.ПП
 * [Кохлевский](https://github.com/intmainreturn00/imperial_lab/wiki/Кохлевский) (2 Тобольская, Ишимская ПУ)
+* |[Татищев](https://github.com/intmainreturn00/imperial_lab/wiki/Татищев)
 </details><details>
 <summary>Главное управление Западной Сибири</summary>
 
@@ -531,6 +535,7 @@ Welcome to the imperial_lab wiki!
 * [Духович](https://github.com/intmainreturn00/imperial_lab/wiki/Духович) (Томский отдел)
 * [Барышевцев](https://github.com/intmainreturn00/imperial_lab/wiki/Барышевцев) (Омское отделение) 
 * [Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов)
+* |[Татищев](https://github.com/intmainreturn00/imperial_lab/wiki/Татищев) (Общество кооператоров)
 </details><details>
 <summary>Горное управление</summary>
 
@@ -560,6 +565,7 @@ Welcome to the imperial_lab wiki!
 * [Варпаховский](https://github.com/intmainreturn00/imperial_lab/wiki/Варпаховский) (Южно-Уссурийское ПУ, землемер, ст. землемер;) 
 * [Кокоулин](https://github.com/intmainreturn00/imperial_lab/wiki/Кокоулин) (Помощник зав. Ирк. Перес. Районом)
 * [Лыщинский](https://github.com/intmainreturn00/imperial_lab/wiki/Лыщинский)(Инженер-гидротехник) 
+* [Татищев](https://github.com/intmainreturn00/imperial_lab/wiki/Татищев)
 </details><details>
 <summary>Сибирский институт сельского хозяйства и лесоводства / ОмСХИ</summary>
 

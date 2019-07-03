@@ -326,6 +326,7 @@ Welcome to the imperial_lab wiki!
 <summary>ВКП (б)</summary>
 
 * [Добецкий](https://github.com/intmainreturn00/imperial_lab/wiki/Добецкий)
+* [Берг](https://github.com/intmainreturn00/imperial_lab/wiki/Берг)
 </details><details>
 <summary>Союз политических ссыльных</summary>
 
@@ -578,6 +579,7 @@ Welcome to the imperial_lab wiki!
 * [Плодовский](https://github.com/intmainreturn00/imperial_lab/wiki/Плодовский)
 * [Кокоулин](https://github.com/intmainreturn00/imperial_lab/wiki/Кокоулин) 
 * [Сборовский](https://github.com/intmainreturn00/imperial_lab/wiki/Сборовский)
+* [Берг](https://github.com/intmainreturn00/imperial_lab/wiki/Берг)
 </details><details>
 <summary>Омское сельскохозяйственное училище</summary>
 

@@ -485,6 +485,7 @@ Welcome to the imperial_lab wiki!
 * [Скалозубов](https://github.com/intmainreturn00/imperial_lab/wiki/Скалозубов) 
 * [Катанаев](https://github.com/intmainreturn00/imperial_lab/wiki/Катанаев)
 * [Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин)
+* [Чиркин](https://github.com/intmainreturn00/imperial_lab/wiki/Чиркин)
 </details><details>
 <summary>Императорское общество любителей естествознания и этнографии</summary>
 
@@ -600,6 +601,7 @@ Welcome to the imperial_lab wiki!
 <summary>Наркомзем</summary>
 
 * [Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов)
+* [Чиркин](https://github.com/intmainreturn00/imperial_lab/wiki/Чиркин) уполномоченный по обследованию Севера колониального отдела
 </details><details>
 <summary>Министерство земледелия Временного Сибирского правительства</summary>
 

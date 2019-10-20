@@ -75,7 +75,8 @@ Welcome to the imperial_lab wiki!
 * [Буссе](https://github.com/intmainreturn00/imperial_lab/wiki/Буссе) (физ-мат. Ф-т) 
 * [Сувчинский](https://github.com/intmainreturn00/imperial_lab/wiki/Сувчинский) (юридический ф-т) 
 * [Зверев](https://github.com/intmainreturn00/imperial_lab/wiki/Зверев)
-* [Кублицкий-Пиоттух](https://github.com/intmainreturn00/imperial_lab/wiki/Кублицкий-Пиоттух) (юридический ф-т) 
+* [Кублицкий-Пиоттух](https://github.com/intmainreturn00/imperial_lab/wiki/Кублицкий-Пиоттух) (юридический ф-т)
+* [Чиркин](https://github.com/intmainreturn00/imperial_lab/wiki/Чиркин) (юридический ф-т)  
 </details><details>
 <summary>Варшавский университет</summary>
 

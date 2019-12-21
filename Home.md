@@ -70,6 +70,7 @@ Welcome to the imperial_lab wiki!
 * [Кауфман](https://github.com/intmainreturn00/imperial_lab/wiki/Кауфман) (Юридический факультет; магистратура в Московском университете) 
 * [Тхоржевский](https://github.com/intmainreturn00/imperial_lab/wiki/Тхоржевский) (юридический ф-т) 
 * [Клеменц](https://github.com/intmainreturn00/imperial_lab/wiki/Клеменц) (физ.-мат. ф-т) 
+* [Аверинцев](https://github.com/intmainreturn00/imperial_lab/wiki/Аверинцев) (физ.-мат. ф-т) 
 * [Головачев](https://github.com/intmainreturn00/imperial_lab/wiki/Головачев) (юридический ф-т) 
 * [Успенский](https://github.com/intmainreturn00/imperial_lab/wiki/Успенский) (юридический ф-т (не закончил)) 
 * [Буссе](https://github.com/intmainreturn00/imperial_lab/wiki/Буссе) (физ-мат. Ф-т) 

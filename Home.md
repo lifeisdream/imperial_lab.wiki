@@ -698,7 +698,8 @@ Welcome to the imperial_lab wiki!
 
 * [Лубны-Герцык](https://github.com/intmainreturn00/imperial_lab/wiki/Лубны-Герцык) (отд. Миграционных и колонизационных процессов) 
 * [Ямзин](https://github.com/intmainreturn00/imperial_lab/wiki/Ямзин)
-* [Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов) 
+* [Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов)
+* [Аверинцев](https://github.com/intmainreturn00/imperial_lab/wiki/Аверинцев) 
 </details><details>
 <summary>Миссионер РПЦ</summary>
 

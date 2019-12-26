@@ -95,6 +95,7 @@ Welcome to the imperial_lab wiki!
 
 * [Нагнибеда](https://github.com/intmainreturn00/imperial_lab/wiki/Нагнибеда) (с 1908, юр. Фак) 
 * [Кокоулин](https://github.com/intmainreturn00/imperial_lab/wiki/Кокоулин) (медицинский ф-т) 
+* [Баранский](https://github.com/intmainreturn00/imperial_lab/wiki/Баранский)
 </details><details>
 <summary>Академия Генерального штаба</summary>
 
@@ -149,6 +150,7 @@ Welcome to the imperial_lab wiki!
 
 * [Ядринцев](https://github.com/intmainreturn00/imperial_lab/wiki/Ядринцев) (вольнослушатель Санкт-Петербургского университета) 
 * [Серошевский](https://github.com/intmainreturn00/imperial_lab/wiki/Серошевский)
+* [Баранский](https://github.com/intmainreturn00/imperial_lab/wiki/Баранский)
 </details><details>
 <summary>Землемерное училище</summary>
 
@@ -303,6 +305,7 @@ Welcome to the imperial_lab wiki!
 
 * [Юрцовский](https://github.com/intmainreturn00/imperial_lab/wiki/Юрцовский) (1917) 
 * [Галинский](https://github.com/intmainreturn00/imperial_lab/wiki/Галинский) (с 1905) 
+* [Баранский](https://github.com/intmainreturn00/imperial_lab/wiki/Баранский)
 </details><details>
 <summary>ПСР</summary>
 
@@ -450,6 +453,7 @@ Welcome to the imperial_lab wiki!
 * [Зверев](https://github.com/intmainreturn00/imperial_lab/wiki/Зверев) (С 1895 г. Барнаул; 1922 Том. Губ. Стат. Бюро)
 * [Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов) 
 * [Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин) (Сем. области)
+* [Баранский](https://github.com/intmainreturn00/imperial_lab/wiki/Баранский)
 </details><details>
 <summary>Войсковое хозяйственное правление</summary>
 
@@ -488,6 +492,7 @@ Welcome to the imperial_lab wiki!
 * [Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин)
 * [Чиркин](https://github.com/intmainreturn00/imperial_lab/wiki/Чиркин)
 * [Астырев](https://github.com/intmainreturn00/imperial_lab/wiki/Астырев)
+* [Баранский](https://github.com/intmainreturn00/imperial_lab/wiki/Баранский)
 </details><details>
 <summary>Императорское общество любителей естествознания и этнографии</summary>
 
@@ -792,6 +797,7 @@ Welcome to the imperial_lab wiki!
 * [Лыщинский](https://github.com/intmainreturn00/imperial_lab/wiki/Лыщинский) 
 * [Кохлевский](https://github.com/intmainreturn00/imperial_lab/wiki/Кохлевский)
 * [Катанаев](https://github.com/intmainreturn00/imperial_lab/wiki/Катанаев)
+* [Баранский](https://github.com/intmainreturn00/imperial_lab/wiki/Баранский)
 </details><details>
 <summary>Восточная Сибирь - Иркутское генерал-губернаторство</summary>
 
@@ -802,6 +808,7 @@ Welcome to the imperial_lab wiki!
 * [Кокоулин](https://github.com/intmainreturn00/imperial_lab/wiki/Кокоулин) (Иркутская партия) 
 * [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский) (Иркутский уезд)
 * [Жизневский](https://github.com/intmainreturn00/imperial_lab/wiki/Жизневский) 
+* [Баранский](https://github.com/intmainreturn00/imperial_lab/wiki/Баранский)
 </details><details>
 <summary>Дальний Восток - Приамурское генерал-губернаторство</summary>
 

@@ -441,7 +441,7 @@ Welcome to the imperial_lab wiki!
 
 * [Похилевич](https://github.com/intmainreturn00/imperial_lab/wiki/Похилевич)
 * [Ядринцев](https://github.com/intmainreturn00/imperial_lab/wiki/Ядринцев) (зав. статистическим отделом управления АГО, 1894) 
-* [Астырев](https://github.com/intmainreturn00/imperial_lab/wiki/Астырев) (Иркутский губернский статистический комитет) 
+* [Астырев](https://github.com/intmainreturn00/imperial_lab/wiki/Астырев) 
 * [Нагнибеда](https://github.com/intmainreturn00/imperial_lab/wiki/Нагнибеда) (зав. Стат. Партией Томского переселенческого района; с 1920 зав. Том. Губ. Стат. Бюро) 
 * [Петров](https://github.com/intmainreturn00/imperial_lab/wiki/Петров) (Акмолинского ПР) 
 * [Бронштейн](https://github.com/intmainreturn00/imperial_lab/wiki/Бронштейн) (Забгуб.стат. бюро (демографическая перепись); чертежник забгубземуправлении) 
@@ -487,6 +487,7 @@ Welcome to the imperial_lab wiki!
 * [Катанаев](https://github.com/intmainreturn00/imperial_lab/wiki/Катанаев)
 * [Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин)
 * [Чиркин](https://github.com/intmainreturn00/imperial_lab/wiki/Чиркин)
+* [Астырев](https://github.com/intmainreturn00/imperial_lab/wiki/Астырев)
 </details><details>
 <summary>Императорское общество любителей естествознания и этнографии</summary>
 

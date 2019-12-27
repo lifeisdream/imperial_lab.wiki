@@ -33,6 +33,9 @@ Welcome to the imperial_lab wiki!
 ||||[Шадзевич](https://github.com/intmainreturn00/imperial_lab/wiki/Шадзевич)||
 ||||[Юхневич](https://github.com/intmainreturn00/imperial_lab/wiki/Юхневич)
 ||||||[Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт)
+||||||[Берг](https://github.com/intmainreturn00/imperial_lab/wiki/Берг)
+|||[Беркенгейм](https://github.com/intmainreturn00/imperial_lab/wiki/Беркенгейм)
+|||[Кауфман](https://github.com/intmainreturn00/imperial_lab/wiki/Кауфман)
 
 
 </details>

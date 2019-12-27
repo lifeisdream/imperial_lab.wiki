@@ -78,6 +78,7 @@ Welcome to the imperial_lab wiki!
 * [Зверев](https://github.com/intmainreturn00/imperial_lab/wiki/Зверев)
 * [Кублицкий-Пиоттух](https://github.com/intmainreturn00/imperial_lab/wiki/Кублицкий-Пиоттух) (юридический ф-т)
 * [Чиркин](https://github.com/intmainreturn00/imperial_lab/wiki/Чиркин) (юридический ф-т)  
+* [Авчинников](https://github.com/intmainreturn00/imperial_lab/wiki/Авчинников) 
 </details><details>
 <summary>Варшавский университет</summary>
 
@@ -403,6 +404,7 @@ Welcome to the imperial_lab wiki!
 
 * [Глинка](https://github.com/intmainreturn00/imperial_lab/wiki/Глинка) (тов. главноупр. ЗиЗ) 
 * [Кривошеин](https://github.com/intmainreturn00/imperial_lab/wiki/Кривошеин) (с 1905 тов. Главноуправляющего землеустройством и земледелием, с 1908 Главноуправляющий землеустройством и земледелием) 
+[Авчинников](https://github.com/intmainreturn00/imperial_lab/wiki/Авчинников)
 </details><details>
 <summary>Переселенческие, землеустроительные, поземельно-устроительные партии</summary>
 
@@ -466,10 +468,11 @@ Welcome to the imperial_lab wiki!
 * [Трегубов](https://github.com/intmainreturn00/imperial_lab/wiki/Трегубов)
 * [Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин) (депутат Государственной думы Российской империи I и II созывов от Семипалатинской области) 
 * [Седельников](https://github.com/intmainreturn00/imperial_lab/wiki/Седельников) (служил в течение 7 лет землемером на окраинах и два года статистиком по исследованию киргизской степи; депутат Государственной думы Российской империи I созыва от Оренбургского казачьего войска) 
-* [Щербина](https://github.com/intmainreturn00/imperial_lab/wiki/Щербина) (от Кубанской области, казачья группа) 
-* [Скалозубов](https://github.com/intmainreturn00/imperial_lab/wiki/Скалозубов) (II, III от Тобольской губернии) 
+* [Щербина](https://github.com/intmainreturn00/imperial_lab/wiki/Щербина) от Кубанской области, казачья группа 
+* [Скалозубов](https://github.com/intmainreturn00/imperial_lab/wiki/Скалозубов) II, III от Тобольской губернии
 * [Голицын](https://github.com/intmainreturn00/imperial_lab/wiki/Голицын)
 * [Сувчинский](https://github.com/intmainreturn00/imperial_lab/wiki/Сувчинский)
+[Авчинников](https://github.com/intmainreturn00/imperial_lab/wiki/Авчинников) IV от Подольской губернии
 </details><details>
 <summary>Императорское Русское географическое общество / РГО</summary>
 
@@ -620,6 +623,7 @@ Welcome to the imperial_lab wiki!
 
 * [Петров](https://github.com/intmainreturn00/imperial_lab/wiki/Петров) (министр)
 * [Плодовский](https://github.com/intmainreturn00/imperial_lab/wiki/Плодовский) 
+* [Авчинников](https://github.com/intmainreturn00/imperial_lab/wiki/Авчинников)
 </details><details>
 <summary>Сибирская (ЗС) краевая плановая комиссия</summary>
 

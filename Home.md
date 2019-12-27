@@ -32,6 +32,7 @@ Welcome to the imperial_lab wiki!
 ||||[Старычевский](https://github.com/intmainreturn00/imperial_lab/wiki/Старычевский)||
 ||||[Шадзевич](https://github.com/intmainreturn00/imperial_lab/wiki/Шадзевич)||
 ||||[Юхневич](https://github.com/intmainreturn00/imperial_lab/wiki/Юхневич)
+||||||[Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт)
 
 
 </details>
@@ -146,6 +147,7 @@ Welcome to the imperial_lab wiki!
 * [Барышевцев](https://github.com/intmainreturn00/imperial_lab/wiki/Барышевцев) (СПб лесной ин-т) 
 * [Плодовский](https://github.com/intmainreturn00/imperial_lab/wiki/Плодовский) (Петровско-Разумовская сх академия)
 * [Катанаев](https://github.com/intmainreturn00/imperial_lab/wiki/Катанаев)
+* [Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт)
 </details><details>
 <summary>Гимназия</summary>
 
@@ -496,6 +498,7 @@ Welcome to the imperial_lab wiki!
 * [Чиркин](https://github.com/intmainreturn00/imperial_lab/wiki/Чиркин)
 * [Астырев](https://github.com/intmainreturn00/imperial_lab/wiki/Астырев)
 * [Баранский](https://github.com/intmainreturn00/imperial_lab/wiki/Баранский)
+* [Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт)
 </details><details>
 <summary>Императорское общество любителей естествознания и этнографии</summary>
 
@@ -592,6 +595,7 @@ Welcome to the imperial_lab wiki!
 * [Кокоулин](https://github.com/intmainreturn00/imperial_lab/wiki/Кокоулин) 
 * [Сборовский](https://github.com/intmainreturn00/imperial_lab/wiki/Сборовский)
 * [Берг](https://github.com/intmainreturn00/imperial_lab/wiki/Берг)
+* [Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт)
 </details><details>
 <summary>Омское сельскохозяйственное училище</summary>
 
@@ -624,6 +628,7 @@ Welcome to the imperial_lab wiki!
 * [Петров](https://github.com/intmainreturn00/imperial_lab/wiki/Петров) (министр)
 * [Плодовский](https://github.com/intmainreturn00/imperial_lab/wiki/Плодовский) 
 * [Авчинников](https://github.com/intmainreturn00/imperial_lab/wiki/Авчинников)
+* [Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт)
 </details><details>
 <summary>Сибирская (ЗС) краевая плановая комиссия</summary>
 
@@ -802,6 +807,7 @@ Welcome to the imperial_lab wiki!
 * [Кохлевский](https://github.com/intmainreturn00/imperial_lab/wiki/Кохлевский)
 * [Катанаев](https://github.com/intmainreturn00/imperial_lab/wiki/Катанаев)
 * [Баранский](https://github.com/intmainreturn00/imperial_lab/wiki/Баранский)
+* [Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт)
 </details><details>
 <summary>Восточная Сибирь - Иркутское генерал-губернаторство</summary>
 
@@ -813,6 +819,7 @@ Welcome to the imperial_lab wiki!
 * [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский) (Иркутский уезд)
 * [Жизневский](https://github.com/intmainreturn00/imperial_lab/wiki/Жизневский) 
 * [Баранский](https://github.com/intmainreturn00/imperial_lab/wiki/Баранский)
+* [Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт)
 </details><details>
 <summary>Дальний Восток - Приамурское генерал-губернаторство</summary>
 
@@ -834,6 +841,7 @@ Welcome to the imperial_lab wiki!
 * [Кордо](https://github.com/intmainreturn00/imperial_lab/wiki/Кордо) (Омская ПП)
 * [Барышевцев](https://github.com/intmainreturn00/imperial_lab/wiki/Барышевцев)
 * [Лыщинский](https://github.com/intmainreturn00/imperial_lab/wiki/Лыщинский) 
+* [Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт)
 </details><details>
 <summary>Туркестанское генерал-губернаторство</summary>
 

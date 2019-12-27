@@ -59,6 +59,7 @@ Welcome to the imperial_lab wiki!
 * [Лубны-Герцык](https://github.com/intmainreturn00/imperial_lab/wiki/Лубны-Герцык) (естественное отд., экономическое отделение) 
 * [Дорогостайский](https://github.com/intmainreturn00/imperial_lab/wiki/Дорогостайский) (естественное отделение физ.-мат. Ф-т) 
 * [Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин) (мед. ф-т, два курса)
+* [Беркенгейм](https://github.com/intmainreturn00/imperial_lab/wiki/Беркенгейм)
 </details><details>
 <summary>Санкт-Петербургский университет</summary>
 
@@ -214,6 +215,7 @@ Welcome to the imperial_lab wiki!
 <summary>Геттингенский университет</summary>
 
 * [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский)
+* [Беркенгейм](https://github.com/intmainreturn00/imperial_lab/wiki/Беркенгейм)
 </details><details>
 <summary>Тюбенгенский университет</summary>
 
@@ -717,7 +719,8 @@ Welcome to the imperial_lab wiki!
 * [Лубны-Герцык](https://github.com/intmainreturn00/imperial_lab/wiki/Лубны-Герцык) (отд. Миграционных и колонизационных процессов) 
 * [Ямзин](https://github.com/intmainreturn00/imperial_lab/wiki/Ямзин)
 * [Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов)
-* [Аверинцев](https://github.com/intmainreturn00/imperial_lab/wiki/Аверинцев) 
+* [Аверинцев](https://github.com/intmainreturn00/imperial_lab/wiki/Аверинцев)
+* [Беркенгейм](https://github.com/intmainreturn00/imperial_lab/wiki/Беркенгейм) 
 </details><details>
 <summary>Миссионер РПЦ</summary>
 

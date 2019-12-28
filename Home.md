@@ -36,7 +36,7 @@ Welcome to the imperial_lab wiki!
 ||||||[Берг](https://github.com/intmainreturn00/imperial_lab/wiki/Берг)
 |||[Беркенгейм](https://github.com/intmainreturn00/imperial_lab/wiki/Беркенгейм)
 |||[Кауфман](https://github.com/intmainreturn00/imperial_lab/wiki/Кауфман)
-
+|||[Альтшуллер](https://github.com/intmainreturn00/imperial_lab/wiki/Альтшуллер)
 
 </details>
 
@@ -102,6 +102,7 @@ Welcome to the imperial_lab wiki!
 * [Нагнибеда](https://github.com/intmainreturn00/imperial_lab/wiki/Нагнибеда) (с 1908, юр. Фак) 
 * [Кокоулин](https://github.com/intmainreturn00/imperial_lab/wiki/Кокоулин) (медицинский ф-т) 
 * [Баранский](https://github.com/intmainreturn00/imperial_lab/wiki/Баранский)
+* [Альтшуллер](https://github.com/intmainreturn00/imperial_lab/wiki/Альтшуллер) юр.фак
 </details><details>
 <summary>Академия Генерального штаба</summary>
 
@@ -764,7 +765,8 @@ Welcome to the imperial_lab wiki!
 </details><details>
 <summary>Пермский университет</summary>
 
-* [Баранов](https://github.com/intmainreturn00/imperial_lab/wiki/Баранов) (зав. Каф. Ботаники) 
+* [Баранов](https://github.com/intmainreturn00/imperial_lab/wiki/Баранов) (зав. каф. Ботаники) 
+* [Альтшуллер](https://github.com/intmainreturn00/imperial_lab/wiki/Альтшуллер)
 </details><details>
 <summary>Общество естествоиспытателей / Общество испытателей природы</summary>
 
@@ -778,6 +780,7 @@ Welcome to the imperial_lab wiki!
 <summary>Иркутский университет</summary>
 
 * [Дорогостайский](https://github.com/intmainreturn00/imperial_lab/wiki/Дорогостайский)
+* [Альтшуллер](https://github.com/intmainreturn00/imperial_lab/wiki/Альтшуллер)
 </details><details>
 <summary>Союз охотников</summary>
 

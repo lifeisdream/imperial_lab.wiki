@@ -244,7 +244,7 @@ Welcome to the imperial_lab wiki!
 <summary>Политехнический институт</summary>
 
 * [Петров](https://github.com/intmainreturn00/imperial_lab/wiki/Петров) Политехнический ин-т СПб, экономическое отделение 
-* |[Иорданский](https://github.com/intmainreturn00/imperial_lab/wiki/Иорданский) Политехнический ин-т СПб, экономическое отделение
+* [Иорданский](https://github.com/intmainreturn00/imperial_lab/wiki/Иорданский) Политехнический ин-т СПб, экономическое отделение
 </details><details>
 <summary>Киевский университет</summary>
 

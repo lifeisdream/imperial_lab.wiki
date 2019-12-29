@@ -37,6 +37,7 @@ Welcome to the imperial_lab wiki!
 |||[Беркенгейм](https://github.com/intmainreturn00/imperial_lab/wiki/Беркенгейм)
 |||[Кауфман](https://github.com/intmainreturn00/imperial_lab/wiki/Кауфман)
 |||[Альтшуллер](https://github.com/intmainreturn00/imperial_lab/wiki/Альтшуллер)
+|[Иорданский](https://github.com/intmainreturn00/imperial_lab/wiki/Иорданский)
 
 </details>
 
@@ -131,6 +132,7 @@ Welcome to the imperial_lab wiki!
 <summary>Технические институты / Том. Тех. Ин-т</summary>
 
 * [Поплавский](https://github.com/intmainreturn00/imperial_lab/wiki/Поплавский) (горное отделение Томского технологического ин-та) 
+
 </details><details>
 <summary>Медицинские и ветеринарные институты</summary>
 
@@ -241,7 +243,8 @@ Welcome to the imperial_lab wiki!
 </details><details>
 <summary>Политехнический институт</summary>
 
-* [Петров](https://github.com/intmainreturn00/imperial_lab/wiki/Петров) (Санкт-Петербургский, экономическое отделение) 
+* [Петров](https://github.com/intmainreturn00/imperial_lab/wiki/Петров) Политехнический ин-т СПб, экономическое отделение 
+* |[Иорданский](https://github.com/intmainreturn00/imperial_lab/wiki/Иорданский) Политехнический ин-т СПб, экономическое отделение
 </details><details>
 <summary>Киевский университет</summary>
 
@@ -524,6 +527,7 @@ Welcome to the imperial_lab wiki!
 * [Баранов](https://github.com/intmainreturn00/imperial_lab/wiki/Баранов) (1911 - 12 экспедиция по предложению Белебеевского земства; 1920 почвенно-ботаническая экспедиция по Западно-Сибирской лесостепи; 1930-31 почвенно-агр. Отряд в МНР) 
 * [Дорогостайский](https://github.com/intmainreturn00/imperial_lab/wiki/Дорогостайский)
 * [Попов](https://github.com/intmainreturn00/imperial_lab/wiki/Попов)
+* [Иорданский](https://github.com/intmainreturn00/imperial_lab/wiki/Иорданский) Экспедиция по Остяко-Вогулькому краю
 </details><details>
 <summary>Генерал-губернатор</summary>
 
@@ -622,6 +626,7 @@ Welcome to the imperial_lab wiki!
 
 * [Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов)
 * [Чиркин](https://github.com/intmainreturn00/imperial_lab/wiki/Чиркин) уполномоченный по обследованию Севера колониального отдела
+* [Иорданский](https://github.com/intmainreturn00/imperial_lab/wiki/Иорданский) старший специалист по колонизации, заместитель начальника северной колонизационной экспедиции 
 </details><details>
 <summary>Министерство земледелия Временного Сибирского правительства</summary>
 
@@ -722,6 +727,7 @@ Welcome to the imperial_lab wiki!
 * [Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов)
 * [Аверинцев](https://github.com/intmainreturn00/imperial_lab/wiki/Аверинцев)
 * [Беркенгейм](https://github.com/intmainreturn00/imperial_lab/wiki/Беркенгейм) 
+* [Иорданский](https://github.com/intmainreturn00/imperial_lab/wiki/Иорданский)
 </details><details>
 <summary>Миссионер РПЦ</summary>
 

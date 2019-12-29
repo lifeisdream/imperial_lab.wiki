@@ -155,6 +155,8 @@ Welcome to the imperial_lab wiki!
 * [Плодовский](https://github.com/intmainreturn00/imperial_lab/wiki/Плодовский) (Петровско-Разумовская сх академия)
 * [Катанаев](https://github.com/intmainreturn00/imperial_lab/wiki/Катанаев)
 * [Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт)
+* [Ишмаев](https://github.com/intmainreturn00/imperial_lab/wiki/Ишмаев)СПб
+
 </details><details>
 <summary>Гимназия</summary>
 
@@ -344,6 +346,7 @@ Welcome to the imperial_lab wiki!
 
 * [Добецкий](https://github.com/intmainreturn00/imperial_lab/wiki/Добецкий)
 * [Берг](https://github.com/intmainreturn00/imperial_lab/wiki/Берг)
+* [Ишмаев](https://github.com/intmainreturn00/imperial_lab/wiki/Ишмаев)
 </details><details>
 <summary>Союз политических ссыльных</summary>
 
@@ -606,6 +609,7 @@ Welcome to the imperial_lab wiki!
 * [Сборовский](https://github.com/intmainreturn00/imperial_lab/wiki/Сборовский)
 * [Берг](https://github.com/intmainreturn00/imperial_lab/wiki/Берг)
 * [Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт)
+* [Ишмаев](https://github.com/intmainreturn00/imperial_lab/wiki/Ишмаев)
 </details><details>
 <summary>Омское сельскохозяйственное училище</summary>
 
@@ -627,6 +631,7 @@ Welcome to the imperial_lab wiki!
 * [Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов)
 * [Чиркин](https://github.com/intmainreturn00/imperial_lab/wiki/Чиркин) уполномоченный по обследованию Севера колониального отдела
 * [Иорданский](https://github.com/intmainreturn00/imperial_lab/wiki/Иорданский) старший специалист по колонизации, заместитель начальника северной колонизационной экспедиции 
+* [Ишмаев](https://github.com/intmainreturn00/imperial_lab/wiki/Ишмаев)
 </details><details>
 <summary>Министерство земледелия Временного Сибирского правительства</summary>
 
@@ -728,6 +733,7 @@ Welcome to the imperial_lab wiki!
 * [Аверинцев](https://github.com/intmainreturn00/imperial_lab/wiki/Аверинцев)
 * [Беркенгейм](https://github.com/intmainreturn00/imperial_lab/wiki/Беркенгейм) 
 * [Иорданский](https://github.com/intmainreturn00/imperial_lab/wiki/Иорданский)
+* [Ишмаев](https://github.com/intmainreturn00/imperial_lab/wiki/Ишмаев)
 </details><details>
 <summary>Миссионер РПЦ</summary>
 

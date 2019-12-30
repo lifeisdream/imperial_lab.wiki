@@ -734,7 +734,7 @@ Welcome to the imperial_lab wiki!
 * [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский) при Тобольском губернаторе
 * [Лыщинский](https://github.com/intmainreturn00/imperial_lab/wiki/Лыщинский) (ЧОП 7 кл. при ПУ) 
 * [Катанаев](https://github.com/intmainreturn00/imperial_lab/wiki/Катанаев) (ЧОП при генерал-губернаторе ЗС)
-* [Архипов](https://github.com/intmainreturn00/imperial_lab/wiki/Архипов)
+
 </details><details>
 <summary>Общество любителей исследования Алтая</summary>
 
@@ -782,7 +782,7 @@ Welcome to the imperial_lab wiki!
 
 * [Ямзин](https://github.com/intmainreturn00/imperial_lab/wiki/Ямзин)
 * [Кобозев](https://github.com/intmainreturn00/imperial_lab/wiki/Кобозев)
-* [Архипов](https://github.com/intmainreturn00/imperial_lab/wiki/Архипов)
+
 </details><details>
 <summary>Институт исследования Сибири</summary>
 

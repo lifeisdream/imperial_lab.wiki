@@ -39,6 +39,7 @@ Welcome to the imperial_lab wiki!
 |||[Альтшуллер](https://github.com/intmainreturn00/imperial_lab/wiki/Альтшуллер)
 |[Иорданский](https://github.com/intmainreturn00/imperial_lab/wiki/Иорданский)
 |[Макаров](https://github.com/intmainreturn00/imperial_lab/wiki/Макаров)
+||[Асфендияров](https://github.com/intmainreturn00/imperial_lab/wiki/Асфендияров)
 
 </details>
 

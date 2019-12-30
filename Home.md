@@ -756,6 +756,7 @@ Welcome to the imperial_lab wiki!
 * [Копылов](https://github.com/intmainreturn00/imperial_lab/wiki/Копылов)
 * [Макаров](https://github.com/intmainreturn00/imperial_lab/wiki/Макаров)
 * [Артюхов](https://github.com/intmainreturn00/imperial_lab/wiki/Артюхов)
+* [Асфендияров](https://github.com/intmainreturn00/imperial_lab/wiki/Асфендияров)
 </details><details>
 <summary>Миссионер РПЦ</summary>
 

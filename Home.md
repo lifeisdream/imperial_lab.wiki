@@ -64,27 +64,28 @@ Welcome to the imperial_lab wiki!
 </details><details>
 <summary>Санкт-Петербургский университет</summary>
 
-* [Романов](https://github.com/intmainreturn00/imperial_lab/wiki/Романов) (юридический ф-т) 
-* [Дедлов (Кигн)](https://github.com/intmainreturn00/imperial_lab/wiki/Дедлов (Кигн)) (Юридический факультет) 
+* [Романов](https://github.com/intmainreturn00/imperial_lab/wiki/Романов) юридический ф-т 
+* [Дедлов (Кигн)](https://github.com/intmainreturn00/imperial_lab/wiki/Дедлов (Кигн)) юридический факультет 
 * [Вериго](https://github.com/intmainreturn00/imperial_lab/wiki/Вериго) (физ.-мат. Ф-т) 
-* [Дорожинский](https://github.com/intmainreturn00/imperial_lab/wiki/Дорожинский) (Юридический факультет) 
+* [Дорожинский](https://github.com/intmainreturn00/imperial_lab/wiki/Дорожинский) юридический факультет 
 * [Гурвич](https://github.com/intmainreturn00/imperial_lab/wiki/Гурвич)
 * [Гинс](https://github.com/intmainreturn00/imperial_lab/wiki/Гинс)
 * [Гружевский](https://github.com/intmainreturn00/imperial_lab/wiki/Гружевский) (курс естественных наук) 
-* [Васильчиков](https://github.com/intmainreturn00/imperial_lab/wiki/Васильчиков) (юридический ф-т) 
-* [Кривошеин](https://github.com/intmainreturn00/imperial_lab/wiki/Кривошеин) (юридический ф-т) 
-* [Кауфман](https://github.com/intmainreturn00/imperial_lab/wiki/Кауфман) (Юридический факультет; магистратура в Московском университете) 
-* [Тхоржевский](https://github.com/intmainreturn00/imperial_lab/wiki/Тхоржевский) (юридический ф-т) 
-* [Клеменц](https://github.com/intmainreturn00/imperial_lab/wiki/Клеменц) (физ.-мат. ф-т) 
-* [Аверинцев](https://github.com/intmainreturn00/imperial_lab/wiki/Аверинцев) (физ.-мат. ф-т) 
-* [Головачев](https://github.com/intmainreturn00/imperial_lab/wiki/Головачев) (юридический ф-т) 
+* [Васильчиков](https://github.com/intmainreturn00/imperial_lab/wiki/Васильчиков) юридический ф-т 
+* [Кривошеин](https://github.com/intmainreturn00/imperial_lab/wiki/Кривошеин) юридический ф-т 
+* [Кауфман](https://github.com/intmainreturn00/imperial_lab/wiki/Кауфман) юридический факультет; магистратура в Московском университете 
+* [Тхоржевский](https://github.com/intmainreturn00/imperial_lab/wiki/Тхоржевский) юридический ф-т 
+* [Клеменц](https://github.com/intmainreturn00/imperial_lab/wiki/Клеменц) физ.-мат. ф-т 
+* [Аверинцев](https://github.com/intmainreturn00/imperial_lab/wiki/Аверинцев) физ.-мат. ф-т 
+* [Головачев](https://github.com/intmainreturn00/imperial_lab/wiki/Головачев) юридический ф-т 
 * [Успенский](https://github.com/intmainreturn00/imperial_lab/wiki/Успенский) (юридический ф-т (не закончил)) 
 * [Буссе](https://github.com/intmainreturn00/imperial_lab/wiki/Буссе) (физ-мат. Ф-т) 
-* [Сувчинский](https://github.com/intmainreturn00/imperial_lab/wiki/Сувчинский) (юридический ф-т) 
+* [Сувчинский](https://github.com/intmainreturn00/imperial_lab/wiki/Сувчинский) юридический ф-т 
 * [Зверев](https://github.com/intmainreturn00/imperial_lab/wiki/Зверев)
-* [Кублицкий-Пиоттух](https://github.com/intmainreturn00/imperial_lab/wiki/Кублицкий-Пиоттух) (юридический ф-т)
-* [Чиркин](https://github.com/intmainreturn00/imperial_lab/wiki/Чиркин) (юридический ф-т)  
+* [Кублицкий-Пиоттух](https://github.com/intmainreturn00/imperial_lab/wiki/Кублицкий-Пиоттух) юридический ф-т
+* [Чиркин](https://github.com/intmainreturn00/imperial_lab/wiki/Чиркин) юридический ф-т  
 * [Авчинников](https://github.com/intmainreturn00/imperial_lab/wiki/Авчинников) 
+* [Копылов](https://github.com/intmainreturn00/imperial_lab/wiki/Копылов) юридический ф-т 
 </details><details>
 <summary>Варшавский университет</summary>
 
@@ -157,6 +158,7 @@ Welcome to the imperial_lab wiki!
 * [Катанаев](https://github.com/intmainreturn00/imperial_lab/wiki/Катанаев)
 * [Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт)
 * [Ишмаев](https://github.com/intmainreturn00/imperial_lab/wiki/Ишмаев)СПб
+* [Копылов](https://github.com/intmainreturn00/imperial_lab/wiki/Копылов)(СПб лесной ин-т)
 
 </details><details>
 <summary>Гимназия</summary>
@@ -283,7 +285,7 @@ Welcome to the imperial_lab wiki!
 
 * [Елисеев](https://github.com/intmainreturn00/imperial_lab/wiki/Елисеев)
 </details><details>
-<summary>Миссионерские курсы при Казанской духовной академи</summary>
+<summary>Миссионерские курсы при Казанской духовной академии</summary>
 
 * [Елисеев](https://github.com/intmainreturn00/imperial_lab/wiki/Елисеев)
 </details><details>
@@ -361,6 +363,7 @@ Welcome to the imperial_lab wiki!
 
 * [Баранов](https://github.com/intmainreturn00/imperial_lab/wiki/Баранов)
 * [Жизневский](https://github.com/intmainreturn00/imperial_lab/wiki/Жизневский)
+* [Копылов](https://github.com/intmainreturn00/imperial_lab/wiki/Копылов)
 </details></details>
 
 <details>
@@ -423,7 +426,8 @@ Welcome to the imperial_lab wiki!
 
 * [Глинка](https://github.com/intmainreturn00/imperial_lab/wiki/Глинка) (тов. главноупр. ЗиЗ) 
 * [Кривошеин](https://github.com/intmainreturn00/imperial_lab/wiki/Кривошеин) (с 1905 тов. Главноуправляющего землеустройством и земледелием, с 1908 Главноуправляющий землеустройством и земледелием) 
-[Авчинников](https://github.com/intmainreturn00/imperial_lab/wiki/Авчинников)
+* [Авчинников](https://github.com/intmainreturn00/imperial_lab/wiki/Авчинников)
+* * [Копылов](https://github.com/intmainreturn00/imperial_lab/wiki/Копылов)
 </details><details>
 <summary>Переселенческие, землеустроительные, поземельно-устроительные партии</summary>
 
@@ -637,6 +641,7 @@ Welcome to the imperial_lab wiki!
 * [Чиркин](https://github.com/intmainreturn00/imperial_lab/wiki/Чиркин) уполномоченный по обследованию Севера колониального отдела
 * [Иорданский](https://github.com/intmainreturn00/imperial_lab/wiki/Иорданский) старший специалист по колонизации, заместитель начальника северной колонизационной экспедиции 
 * [Ишмаев](https://github.com/intmainreturn00/imperial_lab/wiki/Ишмаев)
+* [Копылов](https://github.com/intmainreturn00/imperial_lab/wiki/Копылов)
 </details><details>
 <summary>Министерство земледелия Временного Сибирского правительства</summary>
 
@@ -740,6 +745,7 @@ Welcome to the imperial_lab wiki!
 * [Иорданский](https://github.com/intmainreturn00/imperial_lab/wiki/Иорданский)
 * [Ишмаев](https://github.com/intmainreturn00/imperial_lab/wiki/Ишмаев)
 * [Кобозев](https://github.com/intmainreturn00/imperial_lab/wiki/Кобозев)
+* [Копылов](https://github.com/intmainreturn00/imperial_lab/wiki/Копылов)
 </details><details>
 <summary>Миссионер РПЦ</summary>
 

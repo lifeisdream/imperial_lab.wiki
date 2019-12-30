@@ -38,6 +38,7 @@ Welcome to the imperial_lab wiki!
 |||[Кауфман](https://github.com/intmainreturn00/imperial_lab/wiki/Кауфман)
 |||[Альтшуллер](https://github.com/intmainreturn00/imperial_lab/wiki/Альтшуллер)
 |[Иорданский](https://github.com/intmainreturn00/imperial_lab/wiki/Иорданский)
+|[Макаров](https://github.com/intmainreturn00/imperial_lab/wiki/Макаров)
 
 </details>
 
@@ -51,16 +52,17 @@ Welcome to the imperial_lab wiki!
 <summary>Московский университет</summary>
 
 * [Балкашин](https://github.com/intmainreturn00/imperial_lab/wiki/Балкашин)
-* [Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин) (медицинский факультет) 
-* [Глинка](https://github.com/intmainreturn00/imperial_lab/wiki/Глинка) (юридический ф-т) 
-* [Воропонов](https://github.com/intmainreturn00/imperial_lab/wiki/Воропонов) (юридический ф-т) 
-* [Куломзин](https://github.com/intmainreturn00/imperial_lab/wiki/Куломзин) (юридический ф-т) 
-* [Уманец](https://github.com/intmainreturn00/imperial_lab/wiki/Уманец) (юридический ф-т) 
-* [Успенский](https://github.com/intmainreturn00/imperial_lab/wiki/Успенский) (юридический ф-т (не закончил)) 
-* [Лубны-Герцык](https://github.com/intmainreturn00/imperial_lab/wiki/Лубны-Герцык) (естественное отд., экономическое отделение) 
-* [Дорогостайский](https://github.com/intmainreturn00/imperial_lab/wiki/Дорогостайский) (естественное отделение физ.-мат. Ф-т) 
-* [Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин) (мед. ф-т, два курса)
+* [Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин) медицинский ф-т 
+* [Глинка](https://github.com/intmainreturn00/imperial_lab/wiki/Глинка) юридический ф-т 
+* [Воропонов](https://github.com/intmainreturn00/imperial_lab/wiki/Воропонов) юридический ф-т 
+* [Куломзин](https://github.com/intmainreturn00/imperial_lab/wiki/Куломзин) юридический ф-т 
+* [Уманец](https://github.com/intmainreturn00/imperial_lab/wiki/Уманец) юридический ф-т 
+* [Успенский](https://github.com/intmainreturn00/imperial_lab/wiki/Успенский) юридический ф-т (не закончил) 
+* [Лубны-Герцык](https://github.com/intmainreturn00/imperial_lab/wiki/Лубны-Герцык) естественное отд., экономический ф-т 
+* [Дорогостайский](https://github.com/intmainreturn00/imperial_lab/wiki/Дорогостайский) естественное отделение физ.-мат. Ф-т 
+* [Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин) мед. ф-т, два курса
 * [Беркенгейм](https://github.com/intmainreturn00/imperial_lab/wiki/Беркенгейм)
+* [Макаров](https://github.com/intmainreturn00/imperial_lab/wiki/Макаров) юридический ф-т
 </details><details>
 <summary>Санкт-Петербургский университет</summary>
 
@@ -364,6 +366,7 @@ Welcome to the imperial_lab wiki!
 * [Баранов](https://github.com/intmainreturn00/imperial_lab/wiki/Баранов)
 * [Жизневский](https://github.com/intmainreturn00/imperial_lab/wiki/Жизневский)
 * [Копылов](https://github.com/intmainreturn00/imperial_lab/wiki/Копылов)
+* [Макаров](https://github.com/intmainreturn00/imperial_lab/wiki/Макаров)
 </details></details>
 
 <details>
@@ -455,7 +458,7 @@ Welcome to the imperial_lab wiki!
 </details><details>
 <summary>Главное управление Западной Сибири</summary>
 
-* [Балкашин](https://github.com/intmainreturn00/imperial_lab/wiki/Балкашин) (канцелярия московского генерал-губернатора; помощник директора Демидовского юридического лицея; русский консул в Чугучаке) 
+* [Балкашин](https://github.com/intmainreturn00/imperial_lab/wiki/Балкашин)  
 * [Ядринцев](https://github.com/intmainreturn00/imperial_lab/wiki/Ядринцев)
 </details><details>
 <summary>Главное управление Восточной Сибири</summary>
@@ -480,6 +483,7 @@ Welcome to the imperial_lab wiki!
 * [Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов) 
 * [Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин) (Сем. области)
 * [Баранский](https://github.com/intmainreturn00/imperial_lab/wiki/Баранский)
+* [Макаров](https://github.com/intmainreturn00/imperial_lab/wiki/Макаров)
 </details><details>
 <summary>Войсковое хозяйственное правление</summary>
 
@@ -643,6 +647,7 @@ Welcome to the imperial_lab wiki!
 * [Иорданский](https://github.com/intmainreturn00/imperial_lab/wiki/Иорданский) старший специалист по колонизации, заместитель начальника северной колонизационной экспедиции 
 * [Ишмаев](https://github.com/intmainreturn00/imperial_lab/wiki/Ишмаев)
 * [Копылов](https://github.com/intmainreturn00/imperial_lab/wiki/Копылов)
+* [Макаров](https://github.com/intmainreturn00/imperial_lab/wiki/Макаров)
 </details><details>
 <summary>Министерство земледелия Временного Сибирского правительства</summary>
 
@@ -747,6 +752,7 @@ Welcome to the imperial_lab wiki!
 * [Ишмаев](https://github.com/intmainreturn00/imperial_lab/wiki/Ишмаев)
 * [Кобозев](https://github.com/intmainreturn00/imperial_lab/wiki/Кобозев)
 * [Копылов](https://github.com/intmainreturn00/imperial_lab/wiki/Копылов)
+* [Макаров](https://github.com/intmainreturn00/imperial_lab/wiki/Макаров)
 </details><details>
 <summary>Миссионер РПЦ</summary>
 
@@ -816,6 +822,7 @@ Welcome to the imperial_lab wiki!
 
 * [Попов](https://github.com/intmainreturn00/imperial_lab/wiki/Попов)
 </details></details>
+<summary>Сельскохозяйственная академия</summary>
 
 <details>
 <summary>Эксперты по пространству карьеры</summary>

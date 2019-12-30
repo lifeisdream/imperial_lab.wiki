@@ -123,7 +123,8 @@ Welcome to the imperial_lab wiki!
 
 * [Трегубов](https://github.com/intmainreturn00/imperial_lab/wiki/Трегубов)
 * [Нагнибеда](https://github.com/intmainreturn00/imperial_lab/wiki/Нагнибеда) (Полтавская духовная семинария) 
-* [Кокоулин](https://github.com/intmainreturn00/imperial_lab/wiki/Кокоулин) (Иркутская) 
+* [Кокоулин](https://github.com/intmainreturn00/imperial_lab/wiki/Кокоулин) (Иркутская)
+* [Кобозев](https://github.com/intmainreturn00/imperial_lab/wiki/Кобозев)
 </details><details>
 <summary>Археологический институт</summary>
 
@@ -242,11 +243,13 @@ Welcome to the imperial_lab wiki!
 
 * [Петров](https://github.com/intmainreturn00/imperial_lab/wiki/Петров)
 * [Поплавский](https://github.com/intmainreturn00/imperial_lab/wiki/Поплавский) (Томское реальное училище) 
+* [Кобозев](https://github.com/intmainreturn00/imperial_lab/wiki/Кобозев)
 </details><details>
 <summary>Политехнический институт</summary>
 
 * [Петров](https://github.com/intmainreturn00/imperial_lab/wiki/Петров) Политехнический ин-т СПб, экономическое отделение 
 * [Иорданский](https://github.com/intmainreturn00/imperial_lab/wiki/Иорданский) Политехнический ин-т СПб, экономическое отделение
+* [Кобозев](https://github.com/intmainreturn00/imperial_lab/wiki/Кобозев)
 </details><details>
 <summary>Киевский университет</summary>
 
@@ -320,6 +323,7 @@ Welcome to the imperial_lab wiki!
 * [Юрцовский](https://github.com/intmainreturn00/imperial_lab/wiki/Юрцовский) (1917) 
 * [Галинский](https://github.com/intmainreturn00/imperial_lab/wiki/Галинский) (с 1905) 
 * [Баранский](https://github.com/intmainreturn00/imperial_lab/wiki/Баранский)
+* [Кобозев](https://github.com/intmainreturn00/imperial_lab/wiki/Кобозев)
 </details><details>
 <summary>ПСР</summary>
 
@@ -347,6 +351,7 @@ Welcome to the imperial_lab wiki!
 * [Добецкий](https://github.com/intmainreturn00/imperial_lab/wiki/Добецкий)
 * [Берг](https://github.com/intmainreturn00/imperial_lab/wiki/Берг)
 * [Ишмаев](https://github.com/intmainreturn00/imperial_lab/wiki/Ишмаев)
+* [Кобозев](https://github.com/intmainreturn00/imperial_lab/wiki/Кобозев)
 </details><details>
 <summary>Союз политических ссыльных</summary>
 
@@ -734,6 +739,7 @@ Welcome to the imperial_lab wiki!
 * [Беркенгейм](https://github.com/intmainreturn00/imperial_lab/wiki/Беркенгейм) 
 * [Иорданский](https://github.com/intmainreturn00/imperial_lab/wiki/Иорданский)
 * [Ишмаев](https://github.com/intmainreturn00/imperial_lab/wiki/Ишмаев)
+* [Кобозев](https://github.com/intmainreturn00/imperial_lab/wiki/Кобозев)
 </details><details>
 <summary>Миссионер РПЦ</summary>
 
@@ -760,6 +766,7 @@ Welcome to the imperial_lab wiki!
 <summary>Московский межевой институт</summary>
 
 * [Ямзин](https://github.com/intmainreturn00/imperial_lab/wiki/Ямзин)
+* [Кобозев](https://github.com/intmainreturn00/imperial_lab/wiki/Кобозев)
 </details><details>
 <summary>Институт исследования Сибири</summary>
 

@@ -398,7 +398,8 @@ Welcome to the imperial_lab wiki!
 * [Яхонтов](https://github.com/intmainreturn00/imperial_lab/wiki/Яхонтов) (пом. Нач. ПУ) 
 * [Чиркин](https://github.com/intmainreturn00/imperial_lab/wiki/Чиркин) (начальник ПУ 1916 - 1917) 
 * [Сувчинский](https://github.com/intmainreturn00/imperial_lab/wiki/Сувчинский)
-|[Татищев](https://github.com/intmainreturn00/imperial_lab/wiki/Татищев) (помощник делопроизводителя, помощник начальника ПУ)
+* [Татищев](https://github.com/intmainreturn00/imperial_lab/wiki/Татищев) помощник делопроизводителя, помощник начальника
+* [Лыщинский](https://github.com/intmainreturn00/imperial_lab/wiki/Лыщинский)
 </details><details>
 <summary>Земский отдел МВД</summary>
 

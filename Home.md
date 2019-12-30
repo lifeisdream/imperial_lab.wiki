@@ -818,11 +818,15 @@ Welcome to the imperial_lab wiki!
 
 * [Дорогостайский](https://github.com/intmainreturn00/imperial_lab/wiki/Дорогостайский)
 </details><details>
+<summary>Сельскохозяйственная академия</summary>
+
+* [Макаров](https://github.com/intmainreturn00/imperial_lab/wiki/Макаров)
+</details><details>
 <summary>штаб Сибирского Военного округа</summary>
 
 * [Попов](https://github.com/intmainreturn00/imperial_lab/wiki/Попов)
 </details></details>
-<summary>Сельскохозяйственная академия</summary>
+
 
 <details>
 <summary>Эксперты по пространству карьеры</summary>

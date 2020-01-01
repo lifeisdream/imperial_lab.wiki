@@ -65,6 +65,7 @@ Welcome to the imperial_lab wiki!
 * [Беркенгейм](https://github.com/intmainreturn00/imperial_lab/wiki/Беркенгейм)
 * [Макаров](https://github.com/intmainreturn00/imperial_lab/wiki/Макаров) юридический ф-т
 * [Симонов](https://github.com/intmainreturn00/imperial_lab/wiki/Симонов) юридический ф-т
+* [Бахрушин](https://github.com/intmainreturn00/imperial_lab/wiki/Бахрушин) историко-филологический ф-т
 </details><details>
 <summary>Санкт-Петербургский университет</summary>
 
@@ -761,6 +762,7 @@ Welcome to the imperial_lab wiki!
 * [Макаров](https://github.com/intmainreturn00/imperial_lab/wiki/Макаров)
 * [Артюхов](https://github.com/intmainreturn00/imperial_lab/wiki/Артюхов)
 * [Асфендияров](https://github.com/intmainreturn00/imperial_lab/wiki/Асфендияров)
+* [Бахрушин](https://github.com/intmainreturn00/imperial_lab/wiki/Бахрушин)
 </details><details>
 <summary>Миссионер РПЦ</summary>
 

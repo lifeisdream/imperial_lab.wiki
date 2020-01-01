@@ -39,6 +39,7 @@ Welcome to the imperial_lab wiki!
 |||[Альтшуллер](https://github.com/intmainreturn00/imperial_lab/wiki/Альтшуллер)
 |[Иорданский](https://github.com/intmainreturn00/imperial_lab/wiki/Иорданский)
 |[Макаров](https://github.com/intmainreturn00/imperial_lab/wiki/Макаров)
+|[Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)
 ||[Асфендияров](https://github.com/intmainreturn00/imperial_lab/wiki/Асфендияров)
 
 </details>
@@ -66,6 +67,7 @@ Welcome to the imperial_lab wiki!
 * [Макаров](https://github.com/intmainreturn00/imperial_lab/wiki/Макаров) юридический ф-т
 * [Симонов](https://github.com/intmainreturn00/imperial_lab/wiki/Симонов) юридический ф-т
 * [Бахрушин](https://github.com/intmainreturn00/imperial_lab/wiki/Бахрушин) историко-филологический ф-т
+
 </details><details>
 <summary>Санкт-Петербургский университет</summary>
 
@@ -91,6 +93,7 @@ Welcome to the imperial_lab wiki!
 * [Чиркин](https://github.com/intmainreturn00/imperial_lab/wiki/Чиркин) юридический ф-т  
 * [Авчинников](https://github.com/intmainreturn00/imperial_lab/wiki/Авчинников) 
 * [Копылов](https://github.com/intmainreturn00/imperial_lab/wiki/Копылов) юридический ф-т 
+* [Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)
 </details><details>
 <summary>Варшавский университет</summary>
 
@@ -114,12 +117,16 @@ Welcome to the imperial_lab wiki!
 <summary>Академия Генерального штаба</summary>
 
 * [Попов](https://github.com/intmainreturn00/imperial_lab/wiki/Попов)
-* [Гейнс](https://github.com/intmainreturn00/imperial_lab/wiki/Гейнс) (Академия Генерального штаба (до 1865)) 
-* [Цитович](https://github.com/intmainreturn00/imperial_lab/wiki/Цитович) (Военная академия)
+* [Гейнс](https://github.com/intmainreturn00/imperial_lab/wiki/Гейнс) 
+* [Цитович](https://github.com/intmainreturn00/imperial_lab/wiki/Цитович) 
+* [Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)
 </details><details>
 <summary>Кадетский корпус</summary>
 
 * [Катанаев](https://github.com/intmainreturn00/imperial_lab/wiki/Катанаев) Омский кадетский корпус
+* [Гейнс](https://github.com/intmainreturn00/imperial_lab/wiki/Гейнс) 
+* [Цитович](https://github.com/intmainreturn00/imperial_lab/wiki/Цитович)
+* [Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)
 </details><details>
 <summary>Духовная академия</summary>
 
@@ -387,6 +394,7 @@ Welcome to the imperial_lab wiki!
 |[Сборовский](https://github.com/intmainreturn00/imperial_lab/wiki/Сборовский)|
 |[Татищев](https://github.com/intmainreturn00/imperial_lab/wiki/Татищев)|
 |[Симонов](https://github.com/intmainreturn00/imperial_lab/wiki/Симонов)|
+|[Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)|
 </details>
 
 <details>
@@ -531,6 +539,7 @@ Welcome to the imperial_lab wiki!
 * [Астырев](https://github.com/intmainreturn00/imperial_lab/wiki/Астырев)
 * [Баранский](https://github.com/intmainreturn00/imperial_lab/wiki/Баранский)
 * [Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт)
+* [Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)
 </details><details>
 <summary>Императорское общество любителей естествознания и этнографии</summary>
 
@@ -551,6 +560,7 @@ Welcome to the imperial_lab wiki!
 * [Дорогостайский](https://github.com/intmainreturn00/imperial_lab/wiki/Дорогостайский)
 * [Попов](https://github.com/intmainreturn00/imperial_lab/wiki/Попов)
 * [Иорданский](https://github.com/intmainreturn00/imperial_lab/wiki/Иорданский) Экспедиция по Остяко-Вогулькому краю
+* [Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)
 </details><details>
 <summary>Генерал-губернатор</summary>
 
@@ -714,6 +724,7 @@ Welcome to the imperial_lab wiki!
 <summary>Общество изучения Амура</summary>
 
 * [Буссе](https://github.com/intmainreturn00/imperial_lab/wiki/Буссе) (Учредитель, председатель) 
+* [Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)
 </details><details>
 <summary>Хабаровский съезд сведущих людей</summary>
 
@@ -877,6 +888,7 @@ Welcome to the imperial_lab wiki!
 * [Жизневский](https://github.com/intmainreturn00/imperial_lab/wiki/Жизневский) 
 * [Баранский](https://github.com/intmainreturn00/imperial_lab/wiki/Баранский)
 * [Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт)
+* [Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)
 </details><details>
 <summary>Дальний Восток - Приамурское генерал-губернаторство</summary>
 
@@ -886,6 +898,7 @@ Welcome to the imperial_lab wiki!
 * [Буссе](https://github.com/intmainreturn00/imperial_lab/wiki/Буссе) (Южно-Уссурийский край, Приморская область) 
 * [Варпаховский](https://github.com/intmainreturn00/imperial_lab/wiki/Варпаховский) (Южно-Уссурийское переселенческое управление, и.д. землемера, 1896; землемер, 1899; ст. землемер, 1902;  крестьянский начальник в Посьетском участке, 1905)
 * [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский) Владивосток, Сахалин 
+* [Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)
 </details><details>
 <summary>Степной край</summary>
 
@@ -926,8 +939,8 @@ Welcome to the imperial_lab wiki!
 </details><details>
 <summary>Кавказ</summary>
 
-* [Васильчиков](h<details>
-https://github.com/intmainreturn00/imperial_lab/wiki/Васильчиков) (комиссия по административному переустройству Закавказья) 
+* [Васильчиков](https://github.com/intmainreturn00/imperial_lab/wiki/Ваильчиков)
+* [Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)
 </details></details>
 
 

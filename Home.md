@@ -64,6 +64,7 @@ Welcome to the imperial_lab wiki!
 * [Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин) мед. ф-т, два курса
 * [Беркенгейм](https://github.com/intmainreturn00/imperial_lab/wiki/Беркенгейм)
 * [Макаров](https://github.com/intmainreturn00/imperial_lab/wiki/Макаров) юридический ф-т
+* [Симонов](https://github.com/intmainreturn00/imperial_lab/wiki/Симонов) юридический ф-т
 </details><details>
 <summary>Санкт-Петербургский университет</summary>
 
@@ -350,6 +351,7 @@ Welcome to the imperial_lab wiki!
 * [Трегубов](https://github.com/intmainreturn00/imperial_lab/wiki/Трегубов)
 * [Голицын](https://github.com/intmainreturn00/imperial_lab/wiki/Голицын)
 * [Сувчинский](https://github.com/intmainreturn00/imperial_lab/wiki/Сувчинский)
+* [Симонов](https://github.com/intmainreturn00/imperial_lab/wiki/Симонов)
 </details><details>
 <summary>ВКП (б)</summary>
 
@@ -382,7 +384,8 @@ Welcome to the imperial_lab wiki!
 |[Здзеховский](https://github.com/intmainreturn00/imperial_lab/wiki/Здзеховский)|[Зембицкий](https://github.com/intmainreturn00/imperial_lab/wiki/Зембицкий)
 |[Сувчинский](https://github.com/intmainreturn00/imperial_lab/wiki/Сувчинский)|
 |[Сборовский](https://github.com/intmainreturn00/imperial_lab/wiki/Сборовский)|
-|[Татищев](https://github.com/intmainreturn00/imperial_lab/wiki/Татищев)
+|[Татищев](https://github.com/intmainreturn00/imperial_lab/wiki/Татищев)|
+|[Симонов](https://github.com/intmainreturn00/imperial_lab/wiki/Симонов)|
 </details>
 
 <details>
@@ -501,7 +504,8 @@ Welcome to the imperial_lab wiki!
 * [Скалозубов](https://github.com/intmainreturn00/imperial_lab/wiki/Скалозубов) II, III от Тобольской губернии
 * [Голицын](https://github.com/intmainreturn00/imperial_lab/wiki/Голицын)
 * [Сувчинский](https://github.com/intmainreturn00/imperial_lab/wiki/Сувчинский)
-[Авчинников](https://github.com/intmainreturn00/imperial_lab/wiki/Авчинников) IV от Подольской губернии
+* [Авчинников](https://github.com/intmainreturn00/imperial_lab/wiki/Авчинников) IV от Подольской губернии
+* [Симонов](https://github.com/intmainreturn00/imperial_lab/wiki/Симонов)III, IV от Воронежской губернии
 </details><details>
 <summary>Императорское Русское географическое общество / РГО</summary>
 

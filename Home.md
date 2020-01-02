@@ -41,6 +41,7 @@ Welcome to the imperial_lab wiki!
 |[Макаров](https://github.com/intmainreturn00/imperial_lab/wiki/Макаров)
 |[Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)
 |[Казнаков](https://github.com/intmainreturn00/imperial_lab/wiki/Казнаков)
+|[Чарушин](https://github.com/intmainreturn00/imperial_lab/wiki/Чарушин)
 ||[Асфендияров](https://github.com/intmainreturn00/imperial_lab/wiki/Асфендияров)
 
 </details>
@@ -95,6 +96,7 @@ Welcome to the imperial_lab wiki!
 * [Авчинников](https://github.com/intmainreturn00/imperial_lab/wiki/Авчинников) 
 * [Копылов](https://github.com/intmainreturn00/imperial_lab/wiki/Копылов) юридический ф-т 
 * [Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)
+* [Чарушин](https://github.com/intmainreturn00/imperial_lab/wiki/Чарушин), юридический ф-т
 </details><details>
 <summary>Варшавский университет</summary>
 
@@ -428,6 +430,7 @@ Welcome to the imperial_lab wiki!
 * [Савич](https://github.com/intmainreturn00/imperial_lab/wiki/Савич) (управ. земским отделом МВД) 
 * [Риттих](https://github.com/intmainreturn00/imperial_lab/wiki/Риттих) (ст. помощник делопроизводителя) 
 * [Сувчинский](https://github.com/intmainreturn00/imperial_lab/wiki/Сувчинский)
+* [Чарушин](https://github.com/intmainreturn00/imperial_lab/wiki/Чарушин), ЧОП
 </details><details>
 <summary>МГИ /МЗиГИ/МЗ</summary>
 
@@ -707,6 +710,7 @@ Welcome to the imperial_lab wiki!
 <summary>Государственный совет</summary>
 
 * [Куломзин](https://github.com/intmainreturn00/imperial_lab/wiki/Куломзин) (с 1902 член ГС; 1915 - 1917 - председатель ГС) 
+* [Казнаков](https://github.com/intmainreturn00/imperial_lab/wiki/Казнаков)
 </details><details>
 <summary>Правительство Юга России</summary>
 
@@ -737,7 +741,7 @@ Welcome to the imperial_lab wiki!
 </details><details>
 <summary>Чиновник особых поручений</summary>
 
-* [Чарушин](https://github.com/intmainreturn00/imperial_lab/wiki/Чарушин)
+* [Чарушин](https://github.com/intmainreturn00/imperial_lab/wiki/Чарушин), при зем. отд. МВД, при ПУ,
 * [Балкашин](https://github.com/intmainreturn00/imperial_lab/wiki/Балкашин) (С 1875 по 1882 при ГУЗС) 
 * [Дорожинский](https://github.com/intmainreturn00/imperial_lab/wiki/Дорожинский) (ЧОП 7 кл.) 
 * [Шуман](https://github.com/intmainreturn00/imperial_lab/wiki/Шуман) (ЧОП 5 кл. при ГУЗиЗ) 

@@ -43,6 +43,7 @@ Welcome to the imperial_lab wiki!
 |[Казнаков](https://github.com/intmainreturn00/imperial_lab/wiki/Казнаков)
 |[Чарушин](https://github.com/intmainreturn00/imperial_lab/wiki/Чарушин)
 ||[Асфендияров](https://github.com/intmainreturn00/imperial_lab/wiki/Асфендияров)
+|||[Чудновский](https://github.com/intmainreturn00/imperial_lab/wiki/Чудновский)
 
 </details>
 
@@ -156,7 +157,7 @@ Welcome to the imperial_lab wiki!
 </details><details>
 <summary>Медицинские и ветеринарные институты</summary>
 
-* [Чудновский](https://github.com/intmainreturn00/imperial_lab/wiki/Чудновский) (Медико-хирургическая академия (СПб)) 
+* [Чудновский](https://github.com/intmainreturn00/imperial_lab/wiki/Чудновский) Медико-хирургическая академия СПб) 
 * [Гурвич](https://github.com/intmainreturn00/imperial_lab/wiki/Гурвич)
 * [Барышевцев](https://github.com/intmainreturn00/imperial_lab/wiki/Барышевцев)
 </details><details>
@@ -327,6 +328,7 @@ Welcome to the imperial_lab wiki!
 <summary>Чайковцы</summary>
 
 * [Клеменц](https://github.com/intmainreturn00/imperial_lab/wiki/Клеменц)
+* [Чудновский](https://github.com/intmainreturn00/imperial_lab/wiki/Чудновский)
 </details><details>
 <summary>Народные социалисты</summary>
 
@@ -355,6 +357,7 @@ Welcome to the imperial_lab wiki!
 * [Скалозубов](https://github.com/intmainreturn00/imperial_lab/wiki/Скалозубов)
 * [Виноградов](https://github.com/intmainreturn00/imperial_lab/wiki/Виноградов)
 * [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский)
+* [Чудновский](https://github.com/intmainreturn00/imperial_lab/wiki/Чудновский)
 </details><details>
 <summary>Правый центр (1917 - )</summary>
 
@@ -575,6 +578,7 @@ Welcome to the imperial_lab wiki!
 * [Иорданский](https://github.com/intmainreturn00/imperial_lab/wiki/Иорданский) Экспедиция по Остяко-Вогулькому краю
 * [Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)
 * [Ядринцев](https://github.com/intmainreturn00/imperial_lab/wiki/Ядринцев)
+* [Чудновский](https://github.com/intmainreturn00/imperial_lab/wiki/Чудновский)
 </details><details>
 <summary>Генерал-губернатор</summary>
 
@@ -898,6 +902,7 @@ Welcome to the imperial_lab wiki!
 * [Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт)
 * [Станкевич](https://github.com/intmainreturn00/imperial_lab/wiki/Станкевич) 
 * [Ядринцев](https://github.com/intmainreturn00/imperial_lab/wiki/Ядринцев)
+* [Чудновский](https://github.com/intmainreturn00/imperial_lab/wiki/Чудновский)
 </details><details>
 <summary>Восточная Сибирь - Иркутское генерал-губернаторство</summary>
 

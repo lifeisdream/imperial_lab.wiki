@@ -88,8 +88,8 @@ Welcome to the imperial_lab wiki!
 * [Клеменц](https://github.com/intmainreturn00/imperial_lab/wiki/Клеменц) физ.-мат. ф-т 
 * [Аверинцев](https://github.com/intmainreturn00/imperial_lab/wiki/Аверинцев) физ.-мат. ф-т 
 * [Головачев](https://github.com/intmainreturn00/imperial_lab/wiki/Головачев) юридический ф-т 
-* [Успенский](https://github.com/intmainreturn00/imperial_lab/wiki/Успенский) (юридический ф-т (не закончил)) 
-* [Буссе](https://github.com/intmainreturn00/imperial_lab/wiki/Буссе) (физ-мат. Ф-т) 
+* [Успенский](https://github.com/intmainreturn00/imperial_lab/wiki/Успенский) юридический ф-т, не закончил 
+* [Буссе](https://github.com/intmainreturn00/imperial_lab/wiki/Буссе) физ-мат. ф-т 
 * [Сувчинский](https://github.com/intmainreturn00/imperial_lab/wiki/Сувчинский) юридический ф-т 
 * [Зверев](https://github.com/intmainreturn00/imperial_lab/wiki/Зверев)
 * [Кублицкий-Пиоттух](https://github.com/intmainreturn00/imperial_lab/wiki/Кублицкий-Пиоттух) юридический ф-т
@@ -97,7 +97,8 @@ Welcome to the imperial_lab wiki!
 * [Авчинников](https://github.com/intmainreturn00/imperial_lab/wiki/Авчинников) 
 * [Копылов](https://github.com/intmainreturn00/imperial_lab/wiki/Копылов) юридический ф-т 
 * [Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)
-* [Чарушин](https://github.com/intmainreturn00/imperial_lab/wiki/Чарушин), юридический ф-т
+* [Чарушин](https://github.com/intmainreturn00/imperial_lab/wiki/Чарушин) юридический ф-т
+* [Ядринцев](https://github.com/intmainreturn00/imperial_lab/wiki/Ядринцев) вольнослушатель, не закончил
 </details><details>
 <summary>Варшавский университет</summary>
 
@@ -180,7 +181,7 @@ Welcome to the imperial_lab wiki!
 </details><details>
 <summary>Гимназия</summary>
 
-* [Ядринцев](https://github.com/intmainreturn00/imperial_lab/wiki/Ядринцев) (вольнослушатель Санкт-Петербургского университета) 
+* [Ядринцев](https://github.com/intmainreturn00/imperial_lab/wiki/Ядринцев) 
 * [Серошевский](https://github.com/intmainreturn00/imperial_lab/wiki/Серошевский)
 * [Баранский](https://github.com/intmainreturn00/imperial_lab/wiki/Баранский)
 </details><details>
@@ -294,7 +295,7 @@ Welcome to the imperial_lab wiki!
 
 * [Татищев](https://github.com/intmainreturn00/imperial_lab/wiki/Татищев)
 </details><details>
-<summary>Казанская центральная крещестко-татарская школа</summary>
+<summary>Казанская центральная крещенско-татарская школа</summary>
 
 * [Елисеев](https://github.com/intmainreturn00/imperial_lab/wiki/Елисеев)
 </details><details>
@@ -336,6 +337,7 @@ Welcome to the imperial_lab wiki!
 * [Петров](https://github.com/intmainreturn00/imperial_lab/wiki/Петров)
 * [Гинс](https://github.com/intmainreturn00/imperial_lab/wiki/Гинс)
 * [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский)
+* [Ядринцев](https://github.com/intmainreturn00/imperial_lab/wiki/Ядринцев)
 </details><details>
 <summary>РСДРП</summary>
 
@@ -481,7 +483,7 @@ Welcome to the imperial_lab wiki!
 <summary>Главное управление Западной Сибири</summary>
 
 * [Балкашин](https://github.com/intmainreturn00/imperial_lab/wiki/Балкашин)  
-* [Ядринцев](https://github.com/intmainreturn00/imperial_lab/wiki/Ядринцев)
+* [Ядринцев](https://github.com/intmainreturn00/imperial_lab/wiki/Ядринцев), столоначальник, ЧОП
 </details><details>
 <summary>Главное управление Восточной Сибири</summary>
 
@@ -572,6 +574,7 @@ Welcome to the imperial_lab wiki!
 * [Попов](https://github.com/intmainreturn00/imperial_lab/wiki/Попов)
 * [Иорданский](https://github.com/intmainreturn00/imperial_lab/wiki/Иорданский) Экспедиция по Остяко-Вогулькому краю
 * [Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)
+* [Ядринцев](https://github.com/intmainreturn00/imperial_lab/wiki/Ядринцев)
 </details><details>
 <summary>Генерал-губернатор</summary>
 
@@ -747,26 +750,27 @@ Welcome to the imperial_lab wiki!
 </details><details>
 <summary>Чиновник особых поручений</summary>
 
-* [Чарушин](https://github.com/intmainreturn00/imperial_lab/wiki/Чарушин), при зем. отд. МВД, при ПУ,
-* [Балкашин](https://github.com/intmainreturn00/imperial_lab/wiki/Балкашин) (С 1875 по 1882 при ГУЗС) 
-* [Дорожинский](https://github.com/intmainreturn00/imperial_lab/wiki/Дорожинский) (ЧОП 7 кл.) 
-* [Шуман](https://github.com/intmainreturn00/imperial_lab/wiki/Шуман) (ЧОП 5 кл. при ГУЗиЗ) 
-* [Хворостанский](https://github.com/intmainreturn00/imperial_lab/wiki/Хворостанский) (ЧОП 7 кл.,) 
-* [Татищев](https://github.com/intmainreturn00/imperial_lab/wiki/Татищев) (ЧОП 5 кл. при ПУ) 
-* [Кокоулин](https://github.com/intmainreturn00/imperial_lab/wiki/Кокоулин) (ЧОП 5 кл при ПУ) 
+* [Чарушин](https://github.com/intmainreturn00/imperial_lab/wiki/Чарушин) при зем. отд. МВД, при ПУ
+* [Балкашин](https://github.com/intmainreturn00/imperial_lab/wiki/Балкашин) С 1875 по 1882 при ГУЗС 
+* [Дорожинский](https://github.com/intmainreturn00/imperial_lab/wiki/Дорожинский) 7 кл. 
+* [Шуман](https://github.com/intmainreturn00/imperial_lab/wiki/Шуман) 5 кл. при ГУЗиЗ 
+* [Хворостанский](https://github.com/intmainreturn00/imperial_lab/wiki/Хворостанский) 7 кл.
+* [Татищев](https://github.com/intmainreturn00/imperial_lab/wiki/Татищев) 5 кл. при ПУ 
+* [Кокоулин](https://github.com/intmainreturn00/imperial_lab/wiki/Кокоулин) 5 кл при ПУ 
 * [Архипов](https://github.com/intmainreturn00/imperial_lab/wiki/Архипов)
-* [Бржезинский](https://github.com/intmainreturn00/imperial_lab/wiki/Бржезинский) (ЧОП 8 кл. при ПУ) 
+* [Бржезинский](https://github.com/intmainreturn00/imperial_lab/wiki/Бржезинский) 8 кл. при ПУ 
 * [Дуров](https://github.com/intmainreturn00/imperial_lab/wiki/Дуров)
 * [Ваганов](https://github.com/intmainreturn00/imperial_lab/wiki/Ваганов)
-* [Станкевич](https://github.com/intmainreturn00/imperial_lab/wiki/Станкевич) (в Кургане для содействия крестьянам) 
+* [Станкевич](https://github.com/intmainreturn00/imperial_lab/wiki/Станкевич) в Кургане для содействия крестьянам 
 * [Половцев-мл.](https://github.com/intmainreturn00/imperial_lab/wiki/Половцев-мл.)
 * [Риттих](https://github.com/intmainreturn00/imperial_lab/wiki/Риттих) (ЧОП при ПУ) 
-* [Молодых](https://github.com/intmainreturn00/imperial_lab/wiki/Молодых) (ЧОП по перес. Делам при Ирк. Г-г) 
+* [Молодых](https://github.com/intmainreturn00/imperial_lab/wiki/Молодых) по перес. Делам при Ирк. г-г 
 * [Сувчинский](https://github.com/intmainreturn00/imperial_lab/wiki/Сувчинский) (при МВД) 
 * [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский) при Тобольском губернаторе
-* [Лыщинский](https://github.com/intmainreturn00/imperial_lab/wiki/Лыщинский) (ЧОП 7 кл. при ПУ) 
-* [Катанаев](https://github.com/intmainreturn00/imperial_lab/wiki/Катанаев) (ЧОП при генерал-губернаторе ЗС)
+* [Лыщинский](https://github.com/intmainreturn00/imperial_lab/wiki/Лыщинский) ЧОП 7 кл. при ПУ 
+* [Катанаев](https://github.com/intmainreturn00/imperial_lab/wiki/Катанаев) при генерал-губернаторе ЗС
 * [Станкевич](https://github.com/intmainreturn00/imperial_lab/wiki/Станкевич) 6 кл.
+* [Ядринцев](https://github.com/intmainreturn00/imperial_lab/wiki/Ядринцев) при генерал-губернаторе ЗС
 
 </details><details>
 <summary>Общество любителей исследования Алтая</summary>
@@ -893,6 +897,7 @@ Welcome to the imperial_lab wiki!
 * [Баранский](https://github.com/intmainreturn00/imperial_lab/wiki/Баранский)
 * [Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт)
 * [Станкевич](https://github.com/intmainreturn00/imperial_lab/wiki/Станкевич) 
+* [Ядринцев](https://github.com/intmainreturn00/imperial_lab/wiki/Ядринцев)
 </details><details>
 <summary>Восточная Сибирь - Иркутское генерал-губернаторство</summary>
 

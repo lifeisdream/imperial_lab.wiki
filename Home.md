@@ -40,6 +40,7 @@ Welcome to the imperial_lab wiki!
 |[Иорданский](https://github.com/intmainreturn00/imperial_lab/wiki/Иорданский)
 |[Макаров](https://github.com/intmainreturn00/imperial_lab/wiki/Макаров)
 |[Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)
+|[Казнаков](https://github.com/intmainreturn00/imperial_lab/wiki/Казнаков)
 ||[Асфендияров](https://github.com/intmainreturn00/imperial_lab/wiki/Асфендияров)
 
 </details>
@@ -120,6 +121,7 @@ Welcome to the imperial_lab wiki!
 * [Гейнс](https://github.com/intmainreturn00/imperial_lab/wiki/Гейнс) 
 * [Цитович](https://github.com/intmainreturn00/imperial_lab/wiki/Цитович) 
 * [Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)
+* [Казнаков](https://github.com/intmainreturn00/imperial_lab/wiki/Казнаков)
 </details><details>
 <summary>Кадетский корпус</summary>
 
@@ -395,6 +397,7 @@ Welcome to the imperial_lab wiki!
 |[Татищев](https://github.com/intmainreturn00/imperial_lab/wiki/Татищев)|
 |[Симонов](https://github.com/intmainreturn00/imperial_lab/wiki/Симонов)|
 |[Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)|
+* [Казнаков](https://github.com/intmainreturn00/imperial_lab/wiki/Казнаков)
 </details>
 
 <details>
@@ -540,6 +543,7 @@ Welcome to the imperial_lab wiki!
 * [Баранский](https://github.com/intmainreturn00/imperial_lab/wiki/Баранский)
 * [Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт)
 * [Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)
+* [Казнаков](https://github.com/intmainreturn00/imperial_lab/wiki/Казнаков)
 </details><details>
 <summary>Императорское общество любителей естествознания и этнографии</summary>
 
@@ -566,6 +570,7 @@ Welcome to the imperial_lab wiki!
 
 * [Крафт](https://github.com/intmainreturn00/imperial_lab/wiki/Крафт)
 * [Шмидт](https://github.com/intmainreturn00/imperial_lab/wiki/Шмидт) (Степной генерал-губернатор) 
+* [Казнаков](https://github.com/intmainreturn00/imperial_lab/wiki/Казнаков) западно-сибирский
 </details><details>
 <summary>Губернатор</summary>
 

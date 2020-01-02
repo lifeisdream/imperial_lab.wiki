@@ -69,6 +69,7 @@ Welcome to the imperial_lab wiki!
 * [Макаров](https://github.com/intmainreturn00/imperial_lab/wiki/Макаров) юридический ф-т
 * [Симонов](https://github.com/intmainreturn00/imperial_lab/wiki/Симонов) юридический ф-т
 * [Бахрушин](https://github.com/intmainreturn00/imperial_lab/wiki/Бахрушин) историко-филологический ф-т
+* [Станкевич](https://github.com/intmainreturn00/imperial_lab/wiki/Станкевич) историко-филологический ф-т
 
 </details><details>
 <summary>Санкт-Петербургский университет</summary>
@@ -421,6 +422,7 @@ Welcome to the imperial_lab wiki!
 * [Сувчинский](https://github.com/intmainreturn00/imperial_lab/wiki/Сувчинский)
 * [Татищев](https://github.com/intmainreturn00/imperial_lab/wiki/Татищев) помощник делопроизводителя, помощник начальника
 * [Лыщинский](https://github.com/intmainreturn00/imperial_lab/wiki/Лыщинский)
+* [Станкевич](https://github.com/intmainreturn00/imperial_lab/wiki/Станкевич), пом. начальника 
 </details><details>
 <summary>Земский отдел МВД</summary>
 
@@ -431,6 +433,7 @@ Welcome to the imperial_lab wiki!
 * [Риттих](https://github.com/intmainreturn00/imperial_lab/wiki/Риттих) (ст. помощник делопроизводителя) 
 * [Сувчинский](https://github.com/intmainreturn00/imperial_lab/wiki/Сувчинский)
 * [Чарушин](https://github.com/intmainreturn00/imperial_lab/wiki/Чарушин), ЧОП
+* [Станкевич](https://github.com/intmainreturn00/imperial_lab/wiki/Станкевич) 
 </details><details>
 <summary>МГИ /МЗиГИ/МЗ</summary>
 
@@ -547,6 +550,7 @@ Welcome to the imperial_lab wiki!
 * [Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт)
 * [Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)
 * [Казнаков](https://github.com/intmainreturn00/imperial_lab/wiki/Казнаков)
+* [Станкевич](https://github.com/intmainreturn00/imperial_lab/wiki/Станкевич) 
 </details><details>
 <summary>Императорское общество любителей естествознания и этнографии</summary>
 
@@ -579,6 +583,7 @@ Welcome to the imperial_lab wiki!
 
 * [Крафт](https://github.com/intmainreturn00/imperial_lab/wiki/Крафт)
 * [Цитович](https://github.com/intmainreturn00/imperial_lab/wiki/Цитович)
+* [Станкевич](https://github.com/intmainreturn00/imperial_lab/wiki/Станкевич) 
 </details><details>
 <summary>ПУ при Наркомате земледелия</summary>
 
@@ -603,6 +608,7 @@ Welcome to the imperial_lab wiki!
 * [Барышевцев](https://github.com/intmainreturn00/imperial_lab/wiki/Барышевцев) (Омское отделение) 
 * [Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов)
 * |[Татищев](https://github.com/intmainreturn00/imperial_lab/wiki/Татищев) (Общество кооператоров)
+* [Станкевич](https://github.com/intmainreturn00/imperial_lab/wiki/Станкевич) 
 </details><details>
 <summary>Горное управление</summary>
 
@@ -760,6 +766,7 @@ Welcome to the imperial_lab wiki!
 * [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский) при Тобольском губернаторе
 * [Лыщинский](https://github.com/intmainreturn00/imperial_lab/wiki/Лыщинский) (ЧОП 7 кл. при ПУ) 
 * [Катанаев](https://github.com/intmainreturn00/imperial_lab/wiki/Катанаев) (ЧОП при генерал-губернаторе ЗС)
+* [Станкевич](https://github.com/intmainreturn00/imperial_lab/wiki/Станкевич) 6 кл.
 
 </details><details>
 <summary>Общество любителей исследования Алтая</summary>
@@ -885,6 +892,7 @@ Welcome to the imperial_lab wiki!
 * [Катанаев](https://github.com/intmainreturn00/imperial_lab/wiki/Катанаев)
 * [Баранский](https://github.com/intmainreturn00/imperial_lab/wiki/Баранский)
 * [Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт)
+* [Станкевич](https://github.com/intmainreturn00/imperial_lab/wiki/Станкевич) 
 </details><details>
 <summary>Восточная Сибирь - Иркутское генерал-губернаторство</summary>
 
@@ -950,6 +958,7 @@ Welcome to the imperial_lab wiki!
 
 * [Васильчиков](https://github.com/intmainreturn00/imperial_lab/wiki/Ваильчиков)
 * [Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)
+* [Станкевич](https://github.com/intmainreturn00/imperial_lab/wiki/Станкевич) 
 </details></details>
 
 

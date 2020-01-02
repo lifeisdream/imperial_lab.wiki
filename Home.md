@@ -496,16 +496,16 @@ Welcome to the imperial_lab wiki!
 <summary>Статистические комитеты / отделы/ партии/бюро</summary>
 
 * [Похилевич](https://github.com/intmainreturn00/imperial_lab/wiki/Похилевич)
-* [Ядринцев](https://github.com/intmainreturn00/imperial_lab/wiki/Ядринцев) (зав. статистическим отделом управления АГО, 1894) 
+* [Ядринцев](https://github.com/intmainreturn00/imperial_lab/wiki/Ядринцев) зав. статистическим отделом управления АГО, 1894 
 * [Астырев](https://github.com/intmainreturn00/imperial_lab/wiki/Астырев) 
-* [Нагнибеда](https://github.com/intmainreturn00/imperial_lab/wiki/Нагнибеда) (зав. Стат. Партией Томского переселенческого района; с 1920 зав. Том. Губ. Стат. Бюро) 
-* [Петров](https://github.com/intmainreturn00/imperial_lab/wiki/Петров) (Акмолинского ПР) 
-* [Бронштейн](https://github.com/intmainreturn00/imperial_lab/wiki/Бронштейн) (Забгуб.стат. бюро (демографическая перепись); чертежник забгубземуправлении) 
+* [Нагнибеда](https://github.com/intmainreturn00/imperial_lab/wiki/Нагнибеда) зав. Стат. Партией Томского переселенческого района; с 1920 зав. Том. Губ. Стат. Бюро 
+* [Петров](https://github.com/intmainreturn00/imperial_lab/wiki/Петров) Акмолинского ПР 
+* [Бронштейн](https://github.com/intmainreturn00/imperial_lab/wiki/Бронштейн) Забгуб.стат. бюро (демографическая перепись); чертежник забгубземуправлении 
 * [Швецов](https://github.com/intmainreturn00/imperial_lab/wiki/Швецов)
-* [Скалозубов](https://github.com/intmainreturn00/imperial_lab/wiki/Скалозубов) (зав. Перм. Стат. Бюро) 
-* [Зверев](https://github.com/intmainreturn00/imperial_lab/wiki/Зверев) (С 1895 г. Барнаул; 1922 Том. Губ. Стат. Бюро)
+* [Скалозубов](https://github.com/intmainreturn00/imperial_lab/wiki/Скалозубов) зав. Перм. Стат. Бюро 
+* [Зверев](https://github.com/intmainreturn00/imperial_lab/wiki/Зверев) С 1895 г. Барнаул; 1922 Том. Губ. Стат. Бюро
 * [Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов) 
-* [Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин) (Сем. области)
+* [Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин) Сем. области
 * [Баранский](https://github.com/intmainreturn00/imperial_lab/wiki/Баранский)
 * [Макаров](https://github.com/intmainreturn00/imperial_lab/wiki/Макаров)
 </details><details>

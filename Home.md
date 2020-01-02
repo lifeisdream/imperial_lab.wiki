@@ -79,7 +79,7 @@ Welcome to the imperial_lab wiki!
 * [Дедлов (Кигн)](https://github.com/intmainreturn00/imperial_lab/wiki/Дедлов (Кигн)) юридический факультет 
 * [Вериго](https://github.com/intmainreturn00/imperial_lab/wiki/Вериго) (физ.-мат. Ф-т) 
 * [Дорожинский](https://github.com/intmainreturn00/imperial_lab/wiki/Дорожинский) юридический факультет 
-* [Гурвич](https://github.com/intmainreturn00/imperial_lab/wiki/Гурвич)
+* [Гурвич](https://github.com/intmainreturn00/imperial_lab/wiki/Гурвич), физ.-мат. отд. 
 * [Гинс](https://github.com/intmainreturn00/imperial_lab/wiki/Гинс)
 * [Гружевский](https://github.com/intmainreturn00/imperial_lab/wiki/Гружевский) (курс естественных наук) 
 * [Васильчиков](https://github.com/intmainreturn00/imperial_lab/wiki/Васильчиков) юридический ф-т 

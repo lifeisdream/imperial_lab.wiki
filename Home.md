@@ -421,13 +421,12 @@ Welcome to the imperial_lab wiki!
 * [Глинка](https://github.com/intmainreturn00/imperial_lab/wiki/Глинка) (начальник ПУ) 
 * [Кривошеин](https://github.com/intmainreturn00/imperial_lab/wiki/Кривошеин) (с 1891 пом. нач. ПУ, с 1902 - и.д. нач. ПУ, с 1904 нач. ПУ) 
 * [Романов](https://github.com/intmainreturn00/imperial_lab/wiki/Романов) (5 отд ПУ) 
-* [Станкевич](https://github.com/intmainreturn00/imperial_lab/wiki/Станкевич) (пом. руководителя ПУ) 
+* [Станкевич](https://github.com/intmainreturn00/imperial_lab/wiki/Станкевич) пом. руководителя ПУ 
 * [Яхонтов](https://github.com/intmainreturn00/imperial_lab/wiki/Яхонтов) (пом. Нач. ПУ) 
 * [Чиркин](https://github.com/intmainreturn00/imperial_lab/wiki/Чиркин) (начальник ПУ 1916 - 1917) 
 * [Сувчинский](https://github.com/intmainreturn00/imperial_lab/wiki/Сувчинский)
 * [Татищев](https://github.com/intmainreturn00/imperial_lab/wiki/Татищев) помощник делопроизводителя, помощник начальника
 * [Лыщинский](https://github.com/intmainreturn00/imperial_lab/wiki/Лыщинский)
-* [Станкевич](https://github.com/intmainreturn00/imperial_lab/wiki/Станкевич), пом. начальника 
 </details><details>
 <summary>Земский отдел МВД</summary>
 
@@ -439,6 +438,7 @@ Welcome to the imperial_lab wiki!
 * [Сувчинский](https://github.com/intmainreturn00/imperial_lab/wiki/Сувчинский)
 * [Чарушин](https://github.com/intmainreturn00/imperial_lab/wiki/Чарушин), ЧОП
 * [Станкевич](https://github.com/intmainreturn00/imperial_lab/wiki/Станкевич) 
+
 </details><details>
 <summary>МГИ /МЗиГИ/МЗ</summary>
 
@@ -555,7 +555,7 @@ Welcome to the imperial_lab wiki!
 * [Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт)
 * [Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)
 * [Казнаков](https://github.com/intmainreturn00/imperial_lab/wiki/Казнаков)
-* [Станкевич](https://github.com/intmainreturn00/imperial_lab/wiki/Станкевич) 
+
 </details><details>
 <summary>Императорское общество любителей естествознания и этнографии</summary>
 
@@ -615,7 +615,7 @@ Welcome to the imperial_lab wiki!
 * [Барышевцев](https://github.com/intmainreturn00/imperial_lab/wiki/Барышевцев) (Омское отделение) 
 * [Ярилов](https://github.com/intmainreturn00/imperial_lab/wiki/Ярилов)
 * |[Татищев](https://github.com/intmainreturn00/imperial_lab/wiki/Татищев) (Общество кооператоров)
-* [Станкевич](https://github.com/intmainreturn00/imperial_lab/wiki/Станкевич) 
+
 </details><details>
 <summary>Горное управление</summary>
 
@@ -765,7 +765,6 @@ Welcome to the imperial_lab wiki!
 * [Бржезинский](https://github.com/intmainreturn00/imperial_lab/wiki/Бржезинский) 8 кл. при ПУ 
 * [Дуров](https://github.com/intmainreturn00/imperial_lab/wiki/Дуров)
 * [Ваганов](https://github.com/intmainreturn00/imperial_lab/wiki/Ваганов)
-* [Станкевич](https://github.com/intmainreturn00/imperial_lab/wiki/Станкевич) в Кургане для содействия крестьянам 
 * [Половцев-мл.](https://github.com/intmainreturn00/imperial_lab/wiki/Половцев-мл.)
 * [Риттих](https://github.com/intmainreturn00/imperial_lab/wiki/Риттих) (ЧОП при ПУ) 
 * [Молодых](https://github.com/intmainreturn00/imperial_lab/wiki/Молодых) по перес. Делам при Ирк. г-г 

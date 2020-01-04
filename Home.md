@@ -691,6 +691,7 @@ Welcome to the imperial_lab wiki!
 * [Петров](https://github.com/intmainreturn00/imperial_lab/wiki/Петров) (управляющий)
 * [Барышевцев](https://github.com/intmainreturn00/imperial_lab/wiki/Барышевцев) 
 * [Ярмош](https://github.com/intmainreturn00/imperial_lab/wiki/Ярмош) (товарищ министра)
+* [Дорогостайский](https://github.com/intmainreturn00/imperial_lab/wiki/Дорогостайский)
 </details><details>
 <summary>Министерство земледелия при Колчаке</summary>
 

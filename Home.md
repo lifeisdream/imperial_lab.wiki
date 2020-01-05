@@ -430,7 +430,6 @@ Welcome to the imperial_lab wiki!
 * [Чермак](https://github.com/intmainreturn00/imperial_lab/wiki/Чермак), упр. отд. статистики
 * [Вощинин](https://github.com/intmainreturn00/imperial_lab/wiki/Вощинин), ревизор
 * [Тресвятский](https://github.com/intmainreturn00/imperial_lab/wiki/Тресвятский), ревизор
-* [Кокоулин](https://github.com/intmainreturn00/imperial_lab/wiki/Кокоулин), пом. нач. 
 </details><details>
 <summary>Земский отдел МВД</summary>
 

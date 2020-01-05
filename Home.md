@@ -44,6 +44,7 @@ Welcome to the imperial_lab wiki!
 |[Чарушин](https://github.com/intmainreturn00/imperial_lab/wiki/Чарушин)
 ||[Асфендияров](https://github.com/intmainreturn00/imperial_lab/wiki/Асфендияров)
 |||[Чудновский](https://github.com/intmainreturn00/imperial_lab/wiki/Чудновский)
+||||||[Шуман](https://github.com/intmainreturn00/imperial_lab/wiki/Шуман)
 
 </details>
 
@@ -203,6 +204,7 @@ Welcome to the imperial_lab wiki!
 
 * [Лыкошин](https://github.com/intmainreturn00/imperial_lab/wiki/Лыкошин) (Павловское военное училище) 
 * [Попов](https://github.com/intmainreturn00/imperial_lab/wiki/Попов)
+* [Шуман](https://github.com/intmainreturn00/imperial_lab/wiki/Шуман), казанское юнкерское
 </details><details>
 <summary>Горное училище</summary>
 
@@ -230,6 +232,7 @@ Welcome to the imperial_lab wiki!
 
 * [Биллевич](https://github.com/intmainreturn00/imperial_lab/wiki/Биллевич) (Казанское зем. Училище) 
 * [Верниковский](https://github.com/intmainreturn00/imperial_lab/wiki/Верниковский) (Уфимское) 
+* [Шуман](https://github.com/intmainreturn00/imperial_lab/wiki/Шуман)
 </details><details>
 <summary>Юрьевский университет</summary>
 
@@ -238,6 +241,7 @@ Welcome to the imperial_lab wiki!
 <summary>Берлинский университет</summary>
 
 * [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский)
+* [Шуман](https://github.com/intmainreturn00/imperial_lab/wiki/Шуман)
 </details><details>
 <summary>Геттингенский университет</summary>
 
@@ -464,7 +468,7 @@ Welcome to the imperial_lab wiki!
 * [Авчинников](https://github.com/intmainreturn00/imperial_lab/wiki/Авчинников)
 * * [Копылов](https://github.com/intmainreturn00/imperial_lab/wiki/Копылов)
 </details><details>
-<summary>Переселенческие, землеустроительные, поземельно-устроительные партии</summary>
+<summary>Переселенческие, землеустроительные, поземельно-устроительные партии, районы</summary>
 
 * [Лавановский](https://github.com/intmainreturn00/imperial_lab/wiki/Лавановский) (Зав. Петропавловским ПП) 
 * [Дорожинский](https://github.com/intmainreturn00/imperial_lab/wiki/Дорожинский)
@@ -486,6 +490,7 @@ Welcome to the imperial_lab wiki!
 * [Жизневский](https://github.com/intmainreturn00/imperial_lab/wiki/Жизневский), землемер, производитель работ, зав. Ирк.ПП
 * [Кохлевский](https://github.com/intmainreturn00/imperial_lab/wiki/Кохлевский) (2 Тобольская, Ишимская ПУ)
 * |[Татищев](https://github.com/intmainreturn00/imperial_lab/wiki/Татищев)
+* [Шуман](https://github.com/intmainreturn00/imperial_lab/wiki/Шуман), зав
 </details><details>
 <summary>Главное управление Западной Сибири</summary>
 
@@ -689,6 +694,7 @@ Welcome to the imperial_lab wiki!
 * [Ишмаев](https://github.com/intmainreturn00/imperial_lab/wiki/Ишмаев)
 * [Копылов](https://github.com/intmainreturn00/imperial_lab/wiki/Копылов)
 * [Макаров](https://github.com/intmainreturn00/imperial_lab/wiki/Макаров)
+* [Шуман](https://github.com/intmainreturn00/imperial_lab/wiki/Шуман)
 </details><details>
 <summary>Министерство земледелия Временного Сибирского правительства</summary>
 
@@ -779,6 +785,7 @@ Welcome to the imperial_lab wiki!
 * [Катанаев](https://github.com/intmainreturn00/imperial_lab/wiki/Катанаев) при генерал-губернаторе ЗС
 * [Станкевич](https://github.com/intmainreturn00/imperial_lab/wiki/Станкевич) 6 кл.
 * [Ядринцев](https://github.com/intmainreturn00/imperial_lab/wiki/Ядринцев) при генерал-губернаторе ЗС
+* [Шуман](https://github.com/intmainreturn00/imperial_lab/wiki/Шуман), МЗ, 5 кл.
 
 </details><details>
 <summary>Общество любителей исследования Алтая</summary>

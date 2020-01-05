@@ -427,7 +427,6 @@ Welcome to the imperial_lab wiki!
 * [Кривошеин](https://github.com/intmainreturn00/imperial_lab/wiki/Кривошеин) (с 1891 пом. нач. ПУ, с 1902 - и.д. нач. ПУ, с 1904 нач. ПУ) 
 * [Романов](https://github.com/intmainreturn00/imperial_lab/wiki/Романов) (5 отд ПУ) 
 * [Станкевич](https://github.com/intmainreturn00/imperial_lab/wiki/Станкевич) пом. руководителя ПУ 
-* [Яхонтов](https://github.com/intmainreturn00/imperial_lab/wiki/Яхонтов) (пом. Нач. ПУ) 
 * [Чиркин](https://github.com/intmainreturn00/imperial_lab/wiki/Чиркин) (начальник ПУ 1916 - 1917) 
 * [Сувчинский](https://github.com/intmainreturn00/imperial_lab/wiki/Сувчинский)
 * [Татищев](https://github.com/intmainreturn00/imperial_lab/wiki/Татищев) помощник делопроизводителя, помощник начальника
@@ -809,6 +808,7 @@ Welcome to the imperial_lab wiki!
 * [Артюхов](https://github.com/intmainreturn00/imperial_lab/wiki/Артюхов)
 * [Асфендияров](https://github.com/intmainreturn00/imperial_lab/wiki/Асфендияров)
 * [Бахрушин](https://github.com/intmainreturn00/imperial_lab/wiki/Бахрушин)
+* [Яхонтов](https://github.com/intmainreturn00/imperial_lab/wiki/Яхонтов)
 </details><details>
 <summary>Миссионер РПЦ</summary>
 

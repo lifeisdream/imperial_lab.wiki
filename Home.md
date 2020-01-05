@@ -351,6 +351,7 @@ Welcome to the imperial_lab wiki!
 <summary>ПСР</summary>
 
 * [Швецов](https://github.com/intmainreturn00/imperial_lab/wiki/Швецов)
+* [Чермак](https://github.com/intmainreturn00/imperial_lab/wiki/Чермак)
 </details><details>
 <summary>Конституционно-демократическая</summary>
 

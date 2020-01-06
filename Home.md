@@ -45,6 +45,7 @@ Welcome to the imperial_lab wiki!
 ||[Асфендияров](https://github.com/intmainreturn00/imperial_lab/wiki/Асфендияров)
 |||[Чудновский](https://github.com/intmainreturn00/imperial_lab/wiki/Чудновский)
 ||||||[Шуман](https://github.com/intmainreturn00/imperial_lab/wiki/Шуман)
+|||[Арнольдов](https://github.com/intmainreturn00/imperial_lab/wiki/Арнольдов)
 
 </details>
 
@@ -269,12 +270,14 @@ Welcome to the imperial_lab wiki!
 * [Петров](https://github.com/intmainreturn00/imperial_lab/wiki/Петров)
 * [Поплавский](https://github.com/intmainreturn00/imperial_lab/wiki/Поплавский) (Томское реальное училище) 
 * [Кобозев](https://github.com/intmainreturn00/imperial_lab/wiki/Кобозев)
+* [Арнольдов](https://github.com/intmainreturn00/imperial_lab/wiki/Арнольдов)
 </details><details>
 <summary>Политехнический институт</summary>
 
 * [Петров](https://github.com/intmainreturn00/imperial_lab/wiki/Петров) Политехнический ин-т СПб, экономическое отделение 
 * [Иорданский](https://github.com/intmainreturn00/imperial_lab/wiki/Иорданский) Политехнический ин-т СПб, экономическое отделение
 * [Кобозев](https://github.com/intmainreturn00/imperial_lab/wiki/Кобозев)
+* [Арнольдов](https://github.com/intmainreturn00/imperial_lab/wiki/Арнольдов)
 </details><details>
 <summary>Киевский университет</summary>
 
@@ -351,6 +354,7 @@ Welcome to the imperial_lab wiki!
 * [Галинский](https://github.com/intmainreturn00/imperial_lab/wiki/Галинский) (с 1905) 
 * [Баранский](https://github.com/intmainreturn00/imperial_lab/wiki/Баранский)
 * [Кобозев](https://github.com/intmainreturn00/imperial_lab/wiki/Кобозев)
+* [Арнольдов](https://github.com/intmainreturn00/imperial_lab/wiki/Арнольдов)
 </details><details>
 <summary>ПСР</summary>
 

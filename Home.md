@@ -46,6 +46,7 @@ Welcome to the imperial_lab wiki!
 |||[Чудновский](https://github.com/intmainreturn00/imperial_lab/wiki/Чудновский)
 ||||||[Шуман](https://github.com/intmainreturn00/imperial_lab/wiki/Шуман)
 |||[Арнольдов](https://github.com/intmainreturn00/imperial_lab/wiki/Арнольдов)
+||||[Кочаровский](https://github.com/intmainreturn00/imperial_lab/wiki/Кочаровский)
 
 </details>
 
@@ -187,6 +188,7 @@ Welcome to the imperial_lab wiki!
 * [Ядринцев](https://github.com/intmainreturn00/imperial_lab/wiki/Ядринцев) 
 * [Серошевский](https://github.com/intmainreturn00/imperial_lab/wiki/Серошевский)
 * [Баранский](https://github.com/intmainreturn00/imperial_lab/wiki/Баранский)
+* [Кочаровский](https://github.com/intmainreturn00/imperial_lab/wiki/Кочаровский)
 </details><details>
 <summary>Землемерное училище</summary>
 

@@ -356,12 +356,12 @@ Welcome to the imperial_lab wiki!
 
 * [Швецов](https://github.com/intmainreturn00/imperial_lab/wiki/Швецов)
 * [Чермак](https://github.com/intmainreturn00/imperial_lab/wiki/Чермак)
+* [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский)
 </details><details>
 <summary>Конституционно-демократическая</summary>
 
 * [Скалозубов](https://github.com/intmainreturn00/imperial_lab/wiki/Скалозубов)
 * [Виноградов](https://github.com/intmainreturn00/imperial_lab/wiki/Виноградов)
-* [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский)
 * [Чудновский](https://github.com/intmainreturn00/imperial_lab/wiki/Чудновский)
 </details><details>
 <summary>Правый центр (1917 - )</summary>

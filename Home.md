@@ -416,7 +416,7 @@ Welcome to the imperial_lab wiki!
 |[Татищев](https://github.com/intmainreturn00/imperial_lab/wiki/Татищев)|
 |[Симонов](https://github.com/intmainreturn00/imperial_lab/wiki/Симонов)|
 |[Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)|
-* [Казнаков](https://github.com/intmainreturn00/imperial_lab/wiki/Казнаков)
+|[Казнаков](https://github.com/intmainreturn00/imperial_lab/wiki/Казнаков)
 </details>
 
 <details>

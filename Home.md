@@ -6,14 +6,14 @@ Welcome to the imperial_lab wiki!
 русский | казах | еврей | поляк | француз | немец
 ---|---|---|---|---|---|
 |[Баранов](https://github.com/intmainreturn00/imperial_lab/wiki/Баранов)|[Букейханов](https://github.com/intmainreturn00/imperial_lab/wiki/Букейханов)|[Бронштейн](https://github.com/intmainreturn00/imperial_lab/wiki/Бронштейн)|[Волк](https://github.com/intmainreturn00/imperial_lab/wiki/Волк)|[Дюжарден](https://github.com/intmainreturn00/imperial_lab/wiki/Дюжарден)|[Крафт](https://github.com/intmainreturn00/imperial_lab/wiki/Крафт)
-|[Васильчиков](https://github.com/intmainreturn00/imperial_lab/wiki/Васильчиков)||[Гурвич](https://github.com/intmainreturn00/imperial_lab/wiki/Гурвич)|[Галинский](https://github.com/intmainreturn00/imperial_lab/wiki/Галинский)||
-|[Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин)||[Кроль](https://github.com/intmainreturn00/imperial_lab/wiki/Кроль)|[Гижинский](https://github.com/intmainreturn00/imperial_lab/wiki/Гижинский)||
-[Татищев](https://github.com/intmainreturn00/imperial_lab/wiki/Татищев)|||[Гружевский](https://github.com/intmainreturn00/imperial_lab/wiki/Гружевский)||
-||||[Дивиш](https://github.com/intmainreturn00/imperial_lab/wiki/Дивиш)||
-||||[Жилинский](https://github.com/intmainreturn00/imperial_lab/wiki/Жилинский)||
-||||[Карпович](https://github.com/intmainreturn00/imperial_lab/wiki/Карпович)||
-||||[Климашевский](https://github.com/intmainreturn00/imperial_lab/wiki/Климашевский)||
-||||[Кохлевский](https://github.com/intmainreturn00/imperial_lab/wiki/Кохлевский)||
+|[Васильчиков](https://github.com/intmainreturn00/imperial_lab/wiki/Васильчиков)|[Асфендияров](https://github.com/intmainreturn00/imperial_lab/wiki/Асфендияров)|[Гурвич](https://github.com/intmainreturn00/imperial_lab/wiki/Гурвич)|[Галинский](https://github.com/intmainreturn00/imperial_lab/wiki/Галинский)||[Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт)
+|[Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин)||[Кроль](https://github.com/intmainreturn00/imperial_lab/wiki/Кроль)|[Гижинский](https://github.com/intmainreturn00/imperial_lab/wiki/Гижинский)||[Берг](https://github.com/intmainreturn00/imperial_lab/wiki/Берг)
+[Татищев](https://github.com/intmainreturn00/imperial_lab/wiki/Татищев)||[Беркенгейм](https://github.com/intmainreturn00/imperial_lab/wiki/Беркенгейм)|[Гружевский](https://github.com/intmainreturn00/imperial_lab/wiki/Гружевский)||[Шуман](https://github.com/intmainreturn00/imperial_lab/wiki/Шуман)
+|[Иорданский](https://github.com/intmainreturn00/imperial_lab/wiki/Иорданский)||[Кауфман](https://github.com/intmainreturn00/imperial_lab/wiki/Кауфман)|[Дивиш](https://github.com/intmainreturn00/imperial_lab/wiki/Дивиш)||
+|[Макаров](https://github.com/intmainreturn00/imperial_lab/wiki/Макаров)||[Альтшуллер](https://github.com/intmainreturn00/imperial_lab/wiki/Альтшуллер)|[Жилинский](https://github.com/intmainreturn00/imperial_lab/wiki/Жилинский)||
+|[Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)||[Чудновский](https://github.com/intmainreturn00/imperial_lab/wiki/Чудновский)|[Карпович](https://github.com/intmainreturn00/imperial_lab/wiki/Карпович)||
+|[Казнаков](https://github.com/intmainreturn00/imperial_lab/wiki/Казнаков)||[Арнольдов](https://github.com/intmainreturn00/imperial_lab/wiki/Арнольдов)|[Климашевский](https://github.com/intmainreturn00/imperial_lab/wiki/Климашевский)||
+|[Чарушин](https://github.com/intmainreturn00/imperial_lab/wiki/Чарушин)|||[Кохлевский](https://github.com/intmainreturn00/imperial_lab/wiki/Кохлевский)||
 ||||[Крживицкий](https://github.com/intmainreturn00/imperial_lab/wiki/Крживицкий)||
 ||||[Кублицкий-Пиоттух](https://github.com/intmainreturn00/imperial_lab/wiki/Кублицкий-Пиоттух)||
 ||||[Курковский](https://github.com/intmainreturn00/imperial_lab/wiki/Курковский)||
@@ -32,20 +32,6 @@ Welcome to the imperial_lab wiki!
 ||||[Старычевский](https://github.com/intmainreturn00/imperial_lab/wiki/Старычевский)||
 ||||[Шадзевич](https://github.com/intmainreturn00/imperial_lab/wiki/Шадзевич)||
 ||||[Юхневич](https://github.com/intmainreturn00/imperial_lab/wiki/Юхневич)
-||||||[Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт)
-||||||[Берг](https://github.com/intmainreturn00/imperial_lab/wiki/Берг)
-|||[Беркенгейм](https://github.com/intmainreturn00/imperial_lab/wiki/Беркенгейм)
-|||[Кауфман](https://github.com/intmainreturn00/imperial_lab/wiki/Кауфман)
-|||[Альтшуллер](https://github.com/intmainreturn00/imperial_lab/wiki/Альтшуллер)
-|[Иорданский](https://github.com/intmainreturn00/imperial_lab/wiki/Иорданский)
-|[Макаров](https://github.com/intmainreturn00/imperial_lab/wiki/Макаров)
-|[Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)
-|[Казнаков](https://github.com/intmainreturn00/imperial_lab/wiki/Казнаков)
-|[Чарушин](https://github.com/intmainreturn00/imperial_lab/wiki/Чарушин)
-||[Асфендияров](https://github.com/intmainreturn00/imperial_lab/wiki/Асфендияров)
-|||[Чудновский](https://github.com/intmainreturn00/imperial_lab/wiki/Чудновский)
-||||||[Шуман](https://github.com/intmainreturn00/imperial_lab/wiki/Шуман)
-|||[Арнольдов](https://github.com/intmainreturn00/imperial_lab/wiki/Арнольдов)
 ||||[Кочаровский](https://github.com/intmainreturn00/imperial_lab/wiki/Кочаровский)
 
 </details>

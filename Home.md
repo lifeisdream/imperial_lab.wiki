@@ -806,6 +806,7 @@ Welcome to the imperial_lab wiki!
 * [Асфендияров](https://github.com/intmainreturn00/imperial_lab/wiki/Асфендияров)
 * [Бахрушин](https://github.com/intmainreturn00/imperial_lab/wiki/Бахрушин)
 * [Яхонтов](https://github.com/intmainreturn00/imperial_lab/wiki/Яхонтов)
+* [Седельников](https://github.com/intmainreturn00/imperial_lab/wiki/Седельников)
 </details><details>
 <summary>Миссионер РПЦ</summary>
 

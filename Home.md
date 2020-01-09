@@ -53,7 +53,7 @@ Welcome to the imperial_lab wiki!
 * [Уманец](https://github.com/intmainreturn00/imperial_lab/wiki/Уманец) юридический ф-т 
 * [Успенский](https://github.com/intmainreturn00/imperial_lab/wiki/Успенский) юридический ф-т (не закончил) 
 * [Лубны-Герцык](https://github.com/intmainreturn00/imperial_lab/wiki/Лубны-Герцык) естественное отд., экономический ф-т 
-* [Дорогостайский](https://github.com/intmainreturn00/imperial_lab/wiki/Дорогостайский) естественное отделение физ.-мат. Ф-т 
+* [Дорогостайский](https://github.com/intmainreturn00/imperial_lab/wiki/Дорогостайский) естественное отд. физ.-мат. Ф-т 
 * [Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин) мед. ф-т, два курса
 * [Беркенгейм](https://github.com/intmainreturn00/imperial_lab/wiki/Беркенгейм)
 * [Макаров](https://github.com/intmainreturn00/imperial_lab/wiki/Макаров) юридический ф-т
@@ -167,6 +167,7 @@ Welcome to the imperial_lab wiki!
 * [Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт)
 * [Ишмаев](https://github.com/intmainreturn00/imperial_lab/wiki/Ишмаев)СПб
 * [Копылов](https://github.com/intmainreturn00/imperial_lab/wiki/Копылов)(СПб лесной ин-т)
+* [Шкапский](https://github.com/intmainreturn00/imperial_lab/wiki/Шкапский) (Петровская земледельческая академия)
 
 </details><details>
 <summary>Гимназия</summary>
@@ -319,6 +320,7 @@ Welcome to the imperial_lab wiki!
 
 * [Гауэнштейн](https://github.com/intmainreturn00/imperial_lab/wiki/Гауэнштейн)
 * [Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин)
+* [Шкапский](https://github.com/intmainreturn00/imperial_lab/wiki/Шкапский)
 </details><details>
 <summary>Чайковцы</summary>
 
@@ -328,6 +330,7 @@ Welcome to the imperial_lab wiki!
 <summary>Народные социалисты</summary>
 
 * [Петров](https://github.com/intmainreturn00/imperial_lab/wiki/Петров)
+* [Шкапский](https://github.com/intmainreturn00/imperial_lab/wiki/Шкапский)
 </details><details>
 <summary>Областники</summary>
 
@@ -457,7 +460,7 @@ Welcome to the imperial_lab wiki!
 * [Глинка](https://github.com/intmainreturn00/imperial_lab/wiki/Глинка) (тов. главноупр. ЗиЗ) 
 * [Кривошеин](https://github.com/intmainreturn00/imperial_lab/wiki/Кривошеин) (с 1905 тов. Главноуправляющего землеустройством и земледелием, с 1908 Главноуправляющий землеустройством и земледелием) 
 * [Авчинников](https://github.com/intmainreturn00/imperial_lab/wiki/Авчинников)
-* * [Копылов](https://github.com/intmainreturn00/imperial_lab/wiki/Копылов)
+* [Копылов](https://github.com/intmainreturn00/imperial_lab/wiki/Копылов)
 </details><details>
 <summary>Переселенческие, землеустроительные, поземельно-устроительные партии, районы</summary>
 
@@ -482,6 +485,7 @@ Welcome to the imperial_lab wiki!
 * [Кохлевский](https://github.com/intmainreturn00/imperial_lab/wiki/Кохлевский) (2 Тобольская, Ишимская ПУ)
 * |[Татищев](https://github.com/intmainreturn00/imperial_lab/wiki/Татищев)
 * [Шуман](https://github.com/intmainreturn00/imperial_lab/wiki/Шуман), зав
+* [Шкапский](https://github.com/intmainreturn00/imperial_lab/wiki/Шкапский)
 </details><details>
 <summary>Главное управление Западной Сибири</summary>
 
@@ -521,8 +525,8 @@ Welcome to the imperial_lab wiki!
 
 * [Вощинин](https://github.com/intmainreturn00/imperial_lab/wiki/Вощинин) (делопроизводитель Государственной думы) 
 * [Трегубов](https://github.com/intmainreturn00/imperial_lab/wiki/Трегубов)
-* [Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин) (депутат Государственной думы Российской империи I и II созывов от Семипалатинской области) 
-* [Седельников](https://github.com/intmainreturn00/imperial_lab/wiki/Седельников) (служил в течение 7 лет землемером на окраинах и два года статистиком по исследованию киргизской степи; депутат Государственной думы Российской империи I созыва от Оренбургского казачьего войска) 
+* [Коншин](https://github.com/intmainreturn00/imperial_lab/wiki/Коншин) I и II созывов от Семипалатинской области 
+* [Седельников](https://github.com/intmainreturn00/imperial_lab/wiki/Седельников) I созыва от Оренбургского казачьего войска) 
 * [Щербина](https://github.com/intmainreturn00/imperial_lab/wiki/Щербина) от Кубанской области, казачья группа 
 * [Скалозубов](https://github.com/intmainreturn00/imperial_lab/wiki/Скалозубов) II, III от Тобольской губернии
 * [Голицын](https://github.com/intmainreturn00/imperial_lab/wiki/Голицын)
@@ -555,6 +559,7 @@ Welcome to the imperial_lab wiki!
 * [Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт)
 * [Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)
 * [Казнаков](https://github.com/intmainreturn00/imperial_lab/wiki/Казнаков)
+* [Шкапский](https://github.com/intmainreturn00/imperial_lab/wiki/Шкапский)
 
 </details><details>
 <summary>Императорское общество любителей естествознания и этнографии</summary>
@@ -633,7 +638,7 @@ Welcome to the imperial_lab wiki!
 </details><details>
 <summary>Землеотводные и ПУ отделами переселенческого управления</summary>
 
-* [Верниковский](https://github.com/intmainreturn00/imperial_lab/wiki/Верниковский) (врио  зав. Землеотводными и ПУ отделами переселенческого управления, 1917) 
+* [Верниковский](https://github.com/intmainreturn00/imperial_lab/wiki/Верниковский) 
 </details><details>
 <summary>Районное переселенческое управление</summary>
 

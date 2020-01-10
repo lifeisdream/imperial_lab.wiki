@@ -168,6 +168,7 @@ Welcome to the imperial_lab wiki!
 * [Ишмаев](https://github.com/intmainreturn00/imperial_lab/wiki/Ишмаев)СПб
 * [Копылов](https://github.com/intmainreturn00/imperial_lab/wiki/Копылов)(СПб лесной ин-т)
 * [Шкапский](https://github.com/intmainreturn00/imperial_lab/wiki/Шкапский) (Петровская земледельческая академия)
+* [Вейс](https://github.com/intmainreturn00/imperial_lab/wiki/Вейс) 
 
 </details><details>
 <summary>Гимназия</summary>
@@ -453,7 +454,8 @@ Welcome to the imperial_lab wiki!
 * [Кублицкий-Пиоттух](https://github.com/intmainreturn00/imperial_lab/wiki/Кублицкий-Пиоттух) (с 1904 директор Департамента государственных земельных имуществ; 1905 - 1914 Лесной департамент) 
 * [Жилинский](https://github.com/intmainreturn00/imperial_lab/wiki/Жилинский) (член совета МГИ, управляющий отделом зем. Улучшений МГИ) 
 * [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский)
-* [Ямзин](https://github.com/intmainreturn00/imperial_lab/wiki/Ямзин)  
+* [Ямзин](https://github.com/intmainreturn00/imperial_lab/wiki/Ямзин) 
+* [Вейс](https://github.com/intmainreturn00/imperial_lab/wiki/Вейс)  
 </details><details>
 <summary>Главное управление землеустройства и земледелия</summary>
 
@@ -461,7 +463,8 @@ Welcome to the imperial_lab wiki!
 * [Кривошеин](https://github.com/intmainreturn00/imperial_lab/wiki/Кривошеин) (с 1905 тов. Главноуправляющего землеустройством и земледелием, с 1908 Главноуправляющий землеустройством и земледелием) 
 * [Авчинников](https://github.com/intmainreturn00/imperial_lab/wiki/Авчинников)
 * [Копылов](https://github.com/intmainreturn00/imperial_lab/wiki/Копылов)
-</details><details>
+* [Вейс](https://github.com/intmainreturn00/imperial_lab/wiki/Вейс) 
+><details>
 <summary>Переселенческие, землеустроительные, поземельно-устроительные партии, районы</summary>
 
 * [Лавановский](https://github.com/intmainreturn00/imperial_lab/wiki/Лавановский) (Зав. Петропавловским ПП) 

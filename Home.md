@@ -848,7 +848,8 @@ Welcome to the imperial_lab wiki!
 
 * [Сборовский](https://github.com/intmainreturn00/imperial_lab/wiki/Сборовский) (сотрудник статистико-экономического отдела) 
 * [Нагнибеда](https://github.com/intmainreturn00/imperial_lab/wiki/Нагнибеда)
-* [Баранов](https://github.com/intmainreturn00/imperial_lab/wiki/Баранов) (секретарь ботанической секции) 
+* [Баранов](https://github.com/intmainreturn00/imperial_lab/wiki/Баранов) (секретарь ботанической секции)
+* [Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт) 
 </details><details>
 <summary>НИИ реконструкции сх</summary>
 

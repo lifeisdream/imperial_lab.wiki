@@ -230,7 +230,8 @@ Welcome to the imperial_lab wiki!
 </details><details>
 <summary>Юрьевский университет</summary>
 
-* [Нагнибеда](https://github.com/intmainreturn00/imperial_lab/wiki/Нагнибеда) (юр.фак) 
+* [Нагнибеда](https://github.com/intmainreturn00/imperial_lab/wiki/Нагнибеда), юр.ф-т 
+* [Абольд](https://github.com/intmainreturn00/imperial_lab/wiki/Абольд), физ.-мат. ф-т
 </details><details>
 <summary>Берлинский университет</summary>
 
@@ -241,6 +242,7 @@ Welcome to the imperial_lab wiki!
 
 * [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский)
 * [Беркенгейм](https://github.com/intmainreturn00/imperial_lab/wiki/Беркенгейм)
+* [Абольд](https://github.com/intmainreturn00/imperial_lab/wiki/Абольд)
 </details><details>
 <summary>Тюбенгенский университет</summary>
 
@@ -350,6 +352,7 @@ Welcome to the imperial_lab wiki!
 * [Баранский](https://github.com/intmainreturn00/imperial_lab/wiki/Баранский)
 * [Кобозев](https://github.com/intmainreturn00/imperial_lab/wiki/Кобозев)
 * [Арнольдов](https://github.com/intmainreturn00/imperial_lab/wiki/Арнольдов)
+* [Абольд](https://github.com/intmainreturn00/imperial_lab/wiki/Абольд)
 </details><details>
 <summary>ПСР</summary>
 
@@ -591,6 +594,7 @@ Welcome to the imperial_lab wiki!
 * [Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)
 * [Ядринцев](https://github.com/intmainreturn00/imperial_lab/wiki/Ядринцев)
 * [Чудновский](https://github.com/intmainreturn00/imperial_lab/wiki/Чудновский)
+* [Абольд](https://github.com/intmainreturn00/imperial_lab/wiki/Абольд)
 </details><details>
 <summary>Генерал-губернатор</summary>
 
@@ -849,7 +853,8 @@ Welcome to the imperial_lab wiki!
 * [Сборовский](https://github.com/intmainreturn00/imperial_lab/wiki/Сборовский) (сотрудник статистико-экономического отдела) 
 * [Нагнибеда](https://github.com/intmainreturn00/imperial_lab/wiki/Нагнибеда)
 * [Баранов](https://github.com/intmainreturn00/imperial_lab/wiki/Баранов) (секретарь ботанической секции)
-* [Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт) 
+* [Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт)
+* [Абольд](https://github.com/intmainreturn00/imperial_lab/wiki/Абольд) 
 </details><details>
 <summary>НИИ реконструкции сх</summary>
 

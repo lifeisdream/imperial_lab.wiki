@@ -91,7 +91,7 @@ Welcome to the imperial_lab wiki!
 * [Чарушин](https://github.com/intmainreturn00/imperial_lab/wiki/Чарушин) юридический ф-т
 * [Ядринцев](https://github.com/intmainreturn00/imperial_lab/wiki/Ядринцев) вольнослушатель, не закончил
 * [Шликевич](https://github.com/intmainreturn00/imperial_lab/wiki/Шликевич) отчислен по прошению
-
+* [Адрианов](https://github.com/intmainreturn00/imperial_lab/wiki/Адрианов)физ.-мат. ф-т
 </details><details>
 <summary>Варшавский университет</summary>
 
@@ -344,6 +344,7 @@ Welcome to the imperial_lab wiki!
 * [Гинс](https://github.com/intmainreturn00/imperial_lab/wiki/Гинс)
 * [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский)
 * [Ядринцев](https://github.com/intmainreturn00/imperial_lab/wiki/Ядринцев)
+* [Адрианов](https://github.com/intmainreturn00/imperial_lab/wiki/Адрианов)
 </details><details>
 <summary>РСДРП</summary>
 
@@ -570,6 +571,7 @@ Welcome to the imperial_lab wiki!
 * [Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)
 * [Казнаков](https://github.com/intmainreturn00/imperial_lab/wiki/Казнаков)
 * [Шкапский](https://github.com/intmainreturn00/imperial_lab/wiki/Шкапский)
+* [Адрианов](https://github.com/intmainreturn00/imperial_lab/wiki/Адрианов)
 
 </details><details>
 <summary>Императорское общество любителей естествознания и этнографии</summary>

@@ -78,17 +78,17 @@ Welcome to the imperial_lab wiki!
 * [Тхоржевский](https://github.com/intmainreturn00/imperial_lab/wiki/Тхоржевский) юридический ф-т 
 * [Клеменц](https://github.com/intmainreturn00/imperial_lab/wiki/Клеменц) физ.-мат. ф-т 
 * [Аверинцев](https://github.com/intmainreturn00/imperial_lab/wiki/Аверинцев) физ.-мат. ф-т 
-* [Головачев](https://github.com/intmainreturn00/imperial_lab/wiki/Головачев) юридический ф-т 
-* [Успенский](https://github.com/intmainreturn00/imperial_lab/wiki/Успенский) юридический ф-т, не закончил 
+* [Головачев](https://github.com/intmainreturn00/imperial_lab/wiki/Головачев) юр. ф-т 
+* [Успенский](https://github.com/intmainreturn00/imperial_lab/wiki/Успенский) юр. ф-т, не закончил 
 * [Буссе](https://github.com/intmainreturn00/imperial_lab/wiki/Буссе) физ-мат. ф-т 
-* [Сувчинский](https://github.com/intmainreturn00/imperial_lab/wiki/Сувчинский) юридический ф-т 
+* [Сувчинский](https://github.com/intmainreturn00/imperial_lab/wiki/Сувчинский) юр. ф-т 
 * [Зверев](https://github.com/intmainreturn00/imperial_lab/wiki/Зверев)
-* [Кублицкий-Пиоттух](https://github.com/intmainreturn00/imperial_lab/wiki/Кублицкий-Пиоттух) юридический ф-т
-* [Чиркин](https://github.com/intmainreturn00/imperial_lab/wiki/Чиркин) юридический ф-т  
+* [Кублицкий-Пиоттух](https://github.com/intmainreturn00/imperial_lab/wiki/Кублицкий-Пиоттух) юр. ф-т
+* [Чиркин](https://github.com/intmainreturn00/imperial_lab/wiki/Чиркин) юр. ф-т  
 * [Авчинников](https://github.com/intmainreturn00/imperial_lab/wiki/Авчинников) 
-* [Копылов](https://github.com/intmainreturn00/imperial_lab/wiki/Копылов) юридический ф-т 
+* [Копылов](https://github.com/intmainreturn00/imperial_lab/wiki/Копылов) юр. ф-т 
 * [Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)
-* [Чарушин](https://github.com/intmainreturn00/imperial_lab/wiki/Чарушин) юридический ф-т
+* [Чарушин](https://github.com/intmainreturn00/imperial_lab/wiki/Чарушин) юр. ф-т
 * [Ядринцев](https://github.com/intmainreturn00/imperial_lab/wiki/Ядринцев) вольнослушатель, не закончил
 * [Шликевич](https://github.com/intmainreturn00/imperial_lab/wiki/Шликевич) отчислен по прошению
 * [Адрианов](https://github.com/intmainreturn00/imperial_lab/wiki/Адрианов)физ.-мат. ф-т
@@ -110,7 +110,7 @@ Welcome to the imperial_lab wiki!
 * [Нагнибеда](https://github.com/intmainreturn00/imperial_lab/wiki/Нагнибеда) (с 1908, юр. Фак) 
 * [Кокоулин](https://github.com/intmainreturn00/imperial_lab/wiki/Кокоулин) (медицинский ф-т) 
 * [Баранский](https://github.com/intmainreturn00/imperial_lab/wiki/Баранский)
-* [Альтшуллер](https://github.com/intmainreturn00/imperial_lab/wiki/Альтшуллер) юр.фак
+* [Альтшуллер](https://github.com/intmainreturn00/imperial_lab/wiki/Альтшуллер) юр.ф-т
 </details><details>
 <summary>Академия Генерального штаба</summary>
 
@@ -156,7 +156,6 @@ Welcome to the imperial_lab wiki!
 <summary>Сельскохозяйственные и лесные институты (академии)</summary>
 
 * [Чермак](https://github.com/intmainreturn00/imperial_lab/wiki/Чермак) (Петровская земледельческая академия) 
-* [Букейханов](https://github.com/intmainreturn00/imperial_lab/wiki/Букейханов) (Омское техническое училище) 
 * [Скалозубов](https://github.com/intmainreturn00/imperial_lab/wiki/Скалозубов) (Петровская зем. И лес. Академия в Москве) 
 * [Александровский](https://github.com/intmainreturn00/imperial_lab/wiki/Александровский) (Ново-Александровский сх институт) 
 * [Добецкий](https://github.com/intmainreturn00/imperial_lab/wiki/Добецкий) (3 курса после 1927) 
@@ -180,10 +179,6 @@ Welcome to the imperial_lab wiki!
 * [Серошевский](https://github.com/intmainreturn00/imperial_lab/wiki/Серошевский)
 * [Баранский](https://github.com/intmainreturn00/imperial_lab/wiki/Баранский)
 * [Кочаровский](https://github.com/intmainreturn00/imperial_lab/wiki/Кочаровский)
-</details><details>
-<summary>Землемерное училище</summary>
-
-* [Седельников](https://github.com/intmainreturn00/imperial_lab/wiki/Седельников) (Уфимское землемерное училище) 
 </details><details>
 <summary>Институт инженеров путей сообщения</summary>
 
@@ -227,7 +222,10 @@ Welcome to the imperial_lab wiki!
 * [Биллевич](https://github.com/intmainreturn00/imperial_lab/wiki/Биллевич) (Казанское зем. Училище) 
 * [Верниковский](https://github.com/intmainreturn00/imperial_lab/wiki/Верниковский) (Уфимское) 
 * [Шуман](https://github.com/intmainreturn00/imperial_lab/wiki/Шуман)
+* [Букейханов](https://github.com/intmainreturn00/imperial_lab/wiki/Букейханов)
+* [Седельников](https://github.com/intmainreturn00/imperial_lab/wiki/Седельников) (Уфимское землемерное училище) 
 </details><details>
+
 <summary>Юрьевский университет</summary>
 
 * [Нагнибеда](https://github.com/intmainreturn00/imperial_lab/wiki/Нагнибеда), юр.ф-т 
@@ -302,9 +300,10 @@ Welcome to the imperial_lab wiki!
 
 * [Елисеев](https://github.com/intmainreturn00/imperial_lab/wiki/Елисеев)
 </details><details>
-<summary>Казанская (инородческая) учительская семинария</summary>
+<summary> Учительская семинария</summary>
 
-* [Елисеев](https://github.com/intmainreturn00/imperial_lab/wiki/Елисеев)
+* [Елисеев](https://github.com/intmainreturn00/imperial_lab/wiki/Елисеев) казанская инородческая
+* [Белоусов](https://github.com/intmainreturn00/imperial_lab/wiki/Белоусов)
 </details><details>
 <summary>Миссионерские курсы при Казанской духовной академии</summary>
 
@@ -354,6 +353,7 @@ Welcome to the imperial_lab wiki!
 * [Кобозев](https://github.com/intmainreturn00/imperial_lab/wiki/Кобозев)
 * [Арнольдов](https://github.com/intmainreturn00/imperial_lab/wiki/Арнольдов)
 * [Абольд](https://github.com/intmainreturn00/imperial_lab/wiki/Абольд)
+* [Белоусов](https://github.com/intmainreturn00/imperial_lab/wiki/Белоусов)
 </details><details>
 <summary>ПСР</summary>
 
@@ -542,8 +542,9 @@ Welcome to the imperial_lab wiki!
 * [Скалозубов](https://github.com/intmainreturn00/imperial_lab/wiki/Скалозубов) II, III от Тобольской губернии
 * [Голицын](https://github.com/intmainreturn00/imperial_lab/wiki/Голицын)
 * [Сувчинский](https://github.com/intmainreturn00/imperial_lab/wiki/Сувчинский)
-* [Авчинников](https://github.com/intmainreturn00/imperial_lab/wiki/Авчинников) IV от Подольской губернии
-* [Симонов](https://github.com/intmainreturn00/imperial_lab/wiki/Симонов)III, IV от Воронежской губернии
+* [Авчинников](https://github.com/intmainreturn00/imperial_lab/wiki/Авчинников) IV от Подольской губ.
+* [Симонов](https://github.com/intmainreturn00/imperial_lab/wiki/Симонов)III, IV от Воронежской губ.
+* [Белоусов](https://github.com/intmainreturn00/imperial_lab/wiki/Белоусов) III, от Иркутской губ.
 </details><details>
 <summary>Императорское Русское географическое общество / РГО</summary>
 

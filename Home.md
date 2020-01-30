@@ -170,7 +170,8 @@ Welcome to the imperial_lab wiki!
 * [Ишмаев](https://github.com/intmainreturn00/imperial_lab/wiki/Ишмаев)СПб
 * [Копылов](https://github.com/intmainreturn00/imperial_lab/wiki/Копылов)(СПб лесной ин-т)
 * [Шкапский](https://github.com/intmainreturn00/imperial_lab/wiki/Шкапский) (Петровская земледельческая академия)
-* [Вейс](https://github.com/intmainreturn00/imperial_lab/wiki/Вейс) 
+* [Вейс](https://github.com/intmainreturn00/imperial_lab/wiki/Вейс)
+* [Букейханов](https://github.com/intmainreturn00/imperial_lab/wiki/Букейханов)
 
 </details><details>
 <summary>Гимназия</summary>
@@ -208,9 +209,10 @@ Welcome to the imperial_lab wiki!
 
 * [Дорожинский](https://github.com/intmainreturn00/imperial_lab/wiki/Дорожинский) (Виленское) 
 </details><details>
-<summary>Политехнические курсы</summary>
+<summary>Политехнические курсы/Технические училища  </summary>
 
 * [Зембицкий](https://github.com/intmainreturn00/imperial_lab/wiki/Зембицкий) (СП политехнические курсы Шуммера) 
+* [Букейханов](https://github.com/intmainreturn00/imperial_lab/wiki/Букейханов)Омское техническое училище
 </details><details>
 <summary>Горный институт</summary>
 
@@ -222,7 +224,6 @@ Welcome to the imperial_lab wiki!
 * [Биллевич](https://github.com/intmainreturn00/imperial_lab/wiki/Биллевич) (Казанское зем. Училище) 
 * [Верниковский](https://github.com/intmainreturn00/imperial_lab/wiki/Верниковский) (Уфимское) 
 * [Шуман](https://github.com/intmainreturn00/imperial_lab/wiki/Шуман)
-* [Букейханов](https://github.com/intmainreturn00/imperial_lab/wiki/Букейханов)
 * [Седельников](https://github.com/intmainreturn00/imperial_lab/wiki/Седельников) (Уфимское землемерное училище) 
 </details><details>
 

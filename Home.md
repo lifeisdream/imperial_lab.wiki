@@ -172,6 +172,7 @@ Welcome to the imperial_lab wiki!
 * [Шкапский](https://github.com/intmainreturn00/imperial_lab/wiki/Шкапский) (Петровская земледельческая академия)
 * [Вейс](https://github.com/intmainreturn00/imperial_lab/wiki/Вейс)
 * [Букейханов](https://github.com/intmainreturn00/imperial_lab/wiki/Букейханов)
+* [Осипов](https://github.com/intmainreturn00/imperial_lab/wiki/Осипов)Московский сх институт
 
 </details><details>
 <summary>Гимназия</summary>
@@ -681,12 +682,14 @@ Welcome to the imperial_lab wiki!
 * [Берг](https://github.com/intmainreturn00/imperial_lab/wiki/Берг)
 * [Арндт](https://github.com/intmainreturn00/imperial_lab/wiki/Арндт)
 * [Ишмаев](https://github.com/intmainreturn00/imperial_lab/wiki/Ишмаев)
+* [Осипов](https://github.com/intmainreturn00/imperial_lab/wiki/Осипов)
 </details><details>
 <summary>Омское сельскохозяйственное училище</summary>
 
 * [Петров](https://github.com/intmainreturn00/imperial_lab/wiki/Петров) (с 1915) 
 * [Плодовский](https://github.com/intmainreturn00/imperial_lab/wiki/Плодовский) 
 * [Лыщинский](https://github.com/intmainreturn00/imperial_lab/wiki/Лыщинский)
+* [Осипов](https://github.com/intmainreturn00/imperial_lab/wiki/Осипов)
 </details><details>
 <summary>Омский политехнический институт</summary>
 

@@ -533,6 +533,7 @@ Welcome to the imperial_lab wiki!
 
 * [Остафьев](https://github.com/intmainreturn00/imperial_lab/wiki/Остафьев)
 * [Катанаев](https://github.com/intmainreturn00/imperial_lab/wiki/Катанаев)
+* [Осипов](https://github.com/intmainreturn00/imperial_lab/wiki/Осипов)
 </details><details>
 <summary>Государственная дума</summary>
 

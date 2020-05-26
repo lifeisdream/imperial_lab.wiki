@@ -368,6 +368,7 @@ Welcome to the imperial_lab wiki!
 * [Скалозубов](https://github.com/intmainreturn00/imperial_lab/wiki/Скалозубов)
 * [Виноградов](https://github.com/intmainreturn00/imperial_lab/wiki/Виноградов)
 * [Чудновский](https://github.com/intmainreturn00/imperial_lab/wiki/Чудновский)
+* [Барышевцев](https://github.com/intmainreturn00/imperial_lab/wiki/Барышевцев)
 </details><details>
 <summary>Правый центр (1917 - )</summary>
 

@@ -126,6 +126,7 @@ Welcome to the imperial_lab wiki!
 * [Гейнс](https://github.com/intmainreturn00/imperial_lab/wiki/Гейнс) 
 * [Цитович](https://github.com/intmainreturn00/imperial_lab/wiki/Цитович)
 * [Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)
+* [Яшеров](https://github.com/intmainreturn00/imperial_lab/wiki/Яшеров)
 </details><details>
 <summary>Духовная академия</summary>
 
@@ -577,11 +578,20 @@ Welcome to the imperial_lab wiki!
 * [Казнаков](https://github.com/intmainreturn00/imperial_lab/wiki/Казнаков)
 * [Шкапский](https://github.com/intmainreturn00/imperial_lab/wiki/Шкапский)
 * [Адрианов](https://github.com/intmainreturn00/imperial_lab/wiki/Адрианов)
+* [Яшеров](https://github.com/intmainreturn00/imperial_lab/wiki/Яшеров)
 
 </details><details>
 <summary>Императорское общество любителей естествознания и этнографии</summary>
 
 * [Гейнс](https://github.com/intmainreturn00/imperial_lab/wiki/Гейнс)
+</details><details>
+<summary>Общество правильной охоты</summary>
+
+* [Яшеров](https://github.com/intmainreturn00/imperial_lab/wiki/Яшеров)
+</details><details>
+<summary>Общество плодоводства и садоводства</summary>
+
+* [Яшеров](https://github.com/intmainreturn00/imperial_lab/wiki/Яшеров)
 </details><details>
 <summary>Экспедиции </summary>
 

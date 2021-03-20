@@ -238,12 +238,16 @@ Welcome to the imperial_lab wiki!
 
 * [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский)
 * [Шуман](https://github.com/intmainreturn00/imperial_lab/wiki/Шуман)
+* [Гинс](https://github.com/intmainreturn00/imperial_lab/wiki/Гинс)
 </details><details>
 <summary>Геттингенский университет</summary>
 
 * [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский)
 * [Беркенгейм](https://github.com/intmainreturn00/imperial_lab/wiki/Беркенгейм)
 * [Абольд](https://github.com/intmainreturn00/imperial_lab/wiki/Абольд)
+</details><details>
+<summary>Гейдельбергский университет</summary>
+* [Гинс](https://github.com/intmainreturn00/imperial_lab/wiki/Гинс)
 </details><details>
 <summary>Тюбенгенский университет</summary>
 
@@ -370,6 +374,7 @@ Welcome to the imperial_lab wiki!
 * [Виноградов](https://github.com/intmainreturn00/imperial_lab/wiki/Виноградов)
 * [Чудновский](https://github.com/intmainreturn00/imperial_lab/wiki/Чудновский)
 * [Барышевцев](https://github.com/intmainreturn00/imperial_lab/wiki/Барышевцев)
+* [Гинс](https://github.com/intmainreturn00/imperial_lab/wiki/Гинс)
 </details><details>
 <summary>Правый центр (1917 - )</summary>
 
@@ -457,7 +462,7 @@ Welcome to the imperial_lab wiki!
 <summary>МГИ /МЗиГИ/МЗ</summary>
 
 * [Кауфман](https://github.com/intmainreturn00/imperial_lab/wiki/Кауфман)
-* [Гинс](https://github.com/intmainreturn00/imperial_lab/wiki/Гинс) (1910, 1917) 
+* [Гинс](https://github.com/intmainreturn00/imperial_lab/wiki/Гинс) 
 * [Васильчиков](https://github.com/intmainreturn00/imperial_lab/wiki/Васильчиков) (Комиссия для исследования положения сельского хозяйства и сельской производительности в России при МГИ) 
 * [Куломзин](https://github.com/intmainreturn00/imperial_lab/wiki/Куломзин) (товарищ МГИ) 
 * [Тхоржевский](https://github.com/intmainreturn00/imperial_lab/wiki/Тхоржевский) (с 1906; управляющий канцелярией МЗ) 

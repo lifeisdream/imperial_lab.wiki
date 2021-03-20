@@ -130,10 +130,11 @@ Welcome to the imperial_lab wiki!
 </details><details>
 <summary>Духовная академия</summary>
 
-* [Похилевич](https://github.com/intmainreturn00/imperial_lab/wiki/Похилевич)
+
 </details><details>
 <summary>Духовная семинария</summary>
 
+* [Похилевич](https://github.com/intmainreturn00/imperial_lab/wiki/Похилевич)
 * [Трегубов](https://github.com/intmainreturn00/imperial_lab/wiki/Трегубов)
 * [Нагнибеда](https://github.com/intmainreturn00/imperial_lab/wiki/Нагнибеда) (Полтавская духовная семинария) 
 * [Кокоулин](https://github.com/intmainreturn00/imperial_lab/wiki/Кокоулин) (Иркутская)

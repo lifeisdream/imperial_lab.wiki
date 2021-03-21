@@ -175,6 +175,7 @@ Welcome to the imperial_lab wiki!
 * [Вейс](https://github.com/intmainreturn00/imperial_lab/wiki/Вейс)
 * [Букейханов](https://github.com/intmainreturn00/imperial_lab/wiki/Букейханов)
 * [Осипов](https://github.com/intmainreturn00/imperial_lab/wiki/Осипов)Московский сх институт
+* [Остафьев](https://github.com/intmainreturn00/imperial_lab/wiki/Остафьев) Петровская земледельческая академия
 
 </details><details>
 <summary>Гимназия</summary>
@@ -424,6 +425,7 @@ Welcome to the imperial_lab wiki!
 |[Симонов](https://github.com/intmainreturn00/imperial_lab/wiki/Симонов)|
 |[Венюков](https://github.com/intmainreturn00/imperial_lab/wiki/Венюков)|
 |[Казнаков](https://github.com/intmainreturn00/imperial_lab/wiki/Казнаков)
+|[Остафьев](https://github.com/intmainreturn00/imperial_lab/wiki/Остафьев)
 </details>
 
 <details>
@@ -472,7 +474,8 @@ Welcome to the imperial_lab wiki!
 * [Жилинский](https://github.com/intmainreturn00/imperial_lab/wiki/Жилинский) (член совета МГИ, управляющий отделом зем. Улучшений МГИ) 
 * [Новомбергский](https://github.com/intmainreturn00/imperial_lab/wiki/Новомбергский)
 * [Ямзин](https://github.com/intmainreturn00/imperial_lab/wiki/Ямзин) 
-* [Вейс](https://github.com/intmainreturn00/imperial_lab/wiki/Вейс)  
+* [Вейс](https://github.com/intmainreturn00/imperial_lab/wiki/Вейс)
+* [Остафьев](https://github.com/intmainreturn00/imperial_lab/wiki/Остафьев)  
 </details><details>
 <summary>Главное управление землеустройства и земледелия</summary>
 
@@ -507,6 +510,7 @@ Welcome to the imperial_lab wiki!
 * [Шуман](https://github.com/intmainreturn00/imperial_lab/wiki/Шуман), зав
 * [Шкапский](https://github.com/intmainreturn00/imperial_lab/wiki/Шкапский)
 * [Шликевич](https://github.com/intmainreturn00/imperial_lab/wiki/Шликевич) Уссурийская партия
+* [Остафьев](https://github.com/intmainreturn00/imperial_lab/wiki/Остафьев) 
 </details><details>
 <summary>Главное управление Западной Сибири</summary>
 
